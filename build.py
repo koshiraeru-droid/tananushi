@@ -32,10 +32,25 @@ SHELF_JS = '''<script>
 function fill(){w.querySelectorAll('.box.pad').forEach(function(x){x.remove()});
  var cols=getComputedStyle(w).gridTemplateColumns.split(' ').length,n=w.children.length,r=n%cols;
  for(var i=0;r&&i<cols-r;i++){var d=document.createElement('div');d.className='box empty pad';d.innerHTML='<div class="n">空き</div>';w.appendChild(d)}}
-fill();addEventListener('resize',fill)})();
+fill();addEventListener('resize',fill);
+ // 棚に箱を置いていく（読み込み時に一度だけ）
+ var boxes=w.querySelectorAll('.box');
+ boxes.forEach(function(b,i){b.style.transitionDelay=(Math.min(i,40)*45)+'ms'});
+ requestAnimationFrame(function(){requestAnimationFrame(function(){w.classList.add('in')})});
+})();
+// スクロールで現れる
+(function(){var els=document.querySelectorAll('.rv,.rv-stagger');
+ if(!('IntersectionObserver' in window)){els.forEach(function(x){x.classList.add('in')});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+ els.forEach(function(x){io.observe(x)})})();
 </script>'''
 
 def e(s): return _h.escape(s, quote=True)
+
+def pic(name, alt, sizes="(max-width:760px) 100vw, 50vw", cls=""):
+    return (f'<figure class="pic {cls}"><img src="img/{name}-md.jpg" '
+            f'srcset="img/{name}-md.jpg 1000w, img/{name}-lg.jpg 1800w" sizes="{sizes}" '
+            f'alt="{e(alt)}" loading="lazy" decoding="async"></figure>')
 
 def contact():
     m = SITE["mail"]
@@ -111,17 +126,23 @@ def page_index():
 </section>
 {SHELF_JS}
 
-<section id="about"><div class="inner prose">
-<h2 class="sec-h"><small>これは何か</small>棚を借りた人だけが入れる、ひとつの本棚</h2>
+<section id="about"><div class="wide split">
+{pic("shelf-window", "窓辺の本棚に並ぶ本", "(max-width:760px) 100vw, 42vw", "rv")}
+<div class="prose">
+<h2 class="sec-h rv"><small>これは何か</small>棚を借りた人だけが入れる、ひとつの本棚</h2>
 <p>シェア型書店は、全国にどんどん増えています。ひとつのお店に、本を選んで並べる人が何十人もいる。でもそのつながりは、お店の中で閉じていて、隣の県のシェア型書店に誰がいるのかは分かりません。</p>
 <p>棚を手放したあとは、もっと見えなくなります。本を選んで人に手渡す面白さを知ってしまった人が、ただの「元・棚主」になって散らばっていく。</p>
 <p>{e(SITE['name'])}は、その人たちを<strong>ひとつの本棚に並べなおす</strong>場所です。いまどこかの棚を借りている人は安く、棚はないけれど続けたい人も入れる。一度でもどこかのシェア型書店と関わった人は、ずっとここにいられます。</p>
 <p>やることは決めていません。本の話をする、ZINEをつくる、詩や短歌を書く、noteを書く、それを一緒にやる。棚主がそれぞれの箱でやってきたことを、ここでは一緒にやれます。</p>
+</div>
 </div></section>
 
+<div class="band">{pic("book-table", "テーブルに置かれた一冊の本とコーヒー", "100vw", "rv band-pic")}
+<p class="band-cap rv">本を選んで、人に手渡す。その面白さを知ってしまった人たちの場所です。</p></div>
+
 <section id="what"><div class="inner">
-<h2 class="sec-h"><small>できること</small>参加すると、こうなります</h2>
-<ul class="list">
+<h2 class="sec-h rv"><small>できること</small>参加すると、こうなります</h2>
+<ul class="list rv-stagger">
 <li><h3>Slackで、全国の棚主と話せる</h3><p>本のこと、棚のこと、つくっているもののこと。地域ごと・テーマごとの部屋で、いつでも。</p></li>
 <li><h3>月に一度、オンラインの定例会</h3><p>顔を見て話す時間。遠くの棚主が、何を選んでどう並べているかを聞けます。</p></li>
 <li><h3>いつでも使えるZoomの部屋</h3><p>参加者ならだれでも開ける部屋をひとつ置いておきます。読書会でも、つくる会でも、勝手に集まってください。</p></li>
@@ -132,8 +153,8 @@ def page_index():
 </div></section>
 
 <section id="who"><div class="inner mid">
-<h2 class="sec-h"><small>料金</small>いま棚があるかどうかで、ふたつ</h2>
-<div class="who">
+<h2 class="sec-h rv"><small>料金</small>いま棚があるかどうかで、ふたつ</h2>
+<div class="who rv-stagger">
 <div>
 <h3>いま、棚を借りている</h3>
 <p class="price">{t:,}円<small>／月</small></p>
@@ -160,17 +181,20 @@ def page_index():
 </ul>
 </div></section>
 
-<section id="join"><div class="inner">
-<h2 class="sec-h"><small>参加の流れ</small>5分で、棚に並びます</h2>
-<ol class="steps">
+<section id="join"><div class="wide split split-r">
+<div>
+<h2 class="sec-h rv"><small>参加の流れ</small>5分で、棚に並びます</h2>
+<ol class="steps rv-stagger">
 <li><h3>区分を選んで、申込む</h3><p>上のボタンから。名前・メールアドレス・屋号・お店の名前を入力して、カードを登録します。</p></li>
 <li><h3>届いたメールから、Slackに入る</h3><p>お支払いの完了画面とメールに、Slackの招待リンクがあります。</p></li>
 <li><h3>自己紹介の部屋に、ひとこと</h3><p>屋号と、いま（または以前）のお店と、好きな本を一冊。それで、あなたの箱がこの棚に並びます。</p></li>
 </ol>
+</div>
+{pic("cabinet", "本と小物が並ぶ木の棚", "(max-width:760px) 100vw, 42vw", "rv")}
 </div></section>
 
 <section id="faq"><div class="inner">
-<h2 class="sec-h">よくある質問</h2>
+<h2 class="sec-h rv">よくある質問</h2>
 <details><summary>「シェア型書店」に決まった定義はありますか</summary><p>ここでは、ひとつのお店の棚を区切って、複数の人がそれぞれ本を選んで売っている形の本屋をそう呼んでいます。「一箱本屋」「棚貸し本屋」「共同書店」など呼び方はさまざまで、どれでも構いません。</p></details>
 <details><summary>棚を借りていることは、どうやって確認しますか</summary><p>申込のときに書いてもらったお店の名前を見るだけで、証明は求めません。信じています。</p></details>
 <details><summary>お店の側（オーナー）も参加できますか</summary><p>できます。棚主としての区分でご参加ください。お店の空き棚や募集の案内も、ここで出せます。</p></details>
@@ -179,7 +203,7 @@ def page_index():
 <details><summary>海外からも参加できますか</summary><p>できます。いまは日本語だけですが、いずれ。</p></details>
 </div></section>
 
-<section class="close"><div class="inner">
+<section class="close"><div class="inner rv">
 <h2>あなたの箱を、この棚に。</h2>
 <p>どこの店の棚主でも、元・棚主でも。本を選んで人に手渡してきた人なら、もう仲間です。</p>
 <div class="cta-row">

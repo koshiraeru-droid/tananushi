@@ -80,6 +80,43 @@ br.sp{display:none}
   .box .s{font-size:9px}
 }
 
+/* ── 動き ── */
+.hero .wide > *{opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1{animation-delay:.05s}.hero .lead{animation-delay:.2s}.hero .cta-row{animation-delay:.35s}.hero .hero-note{animation-delay:.45s}
+@keyframes rise{to{opacity:1;transform:none}}
+.shelf-wall .box{opacity:0;transform:translateY(-14px);transition:opacity .5s ease,transform .6s cubic-bezier(.2,.7,.2,1),filter .25s}
+.shelf-wall.in .box{opacity:1;transform:none}
+.shelf-wall.in .box:hover{filter:brightness(1.04)}
+.shelf-wall.in .box.you{animation:pulse 2.4s 1.6s ease-in-out 2}
+@keyframes pulse{0%,100%{outline-color:#fff}50%{outline-color:var(--blue)}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv-stagger > *{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv-stagger.in > *{opacity:1;transform:none}
+.rv-stagger.in > :nth-child(2){transition-delay:.08s}.rv-stagger.in > :nth-child(3){transition-delay:.16s}
+.rv-stagger.in > :nth-child(4){transition-delay:.24s}.rv-stagger.in > :nth-child(5){transition-delay:.32s}.rv-stagger.in > :nth-child(6){transition-delay:.4s}
+.pic{margin:0;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.pic.in img{transform:none}
+details p{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ── 写真つきの段 ── */
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.split .pic{aspect-ratio:3/4}
+.split-r{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.split-r .pic{order:2}
+.band{position:relative;margin:0;padding:0}
+.band .pic{aspect-ratio:16/7}
+.band-cap{position:absolute;left:0;right:0;bottom:clamp(20px,4vw,48px);margin:0;padding:0 var(--inset);
+          font-family:var(--mincho);color:#fff;font-size:clamp(15px,1.8vw,21px);letter-spacing:.08em;
+          text-shadow:0 1px 18px rgba(0,0,0,.45);text-align:center}
+@media (max-width:760px){
+  .split,.split-r{grid-template-columns:1fr}
+  .split .pic{aspect-ratio:4/3;order:0}
+  .band .pic{aspect-ratio:4/3}
+}
+
 /* ── 本文 ── */
 section{padding:clamp(56px,8vw,104px) 0}
 section + section{border-top:1px solid var(--line)}
@@ -154,4 +191,5 @@ details p{color:var(--muted);font-size:14.5px;margin:0 0 16px;max-width:38em}
 .kv{background:#fff;border:1px solid var(--line);padding:22px 24px;margin:18px 0 28px}
 .kv a.big{display:inline-block;font-family:var(--mincho);font-size:17px;font-weight:600;color:var(--blue);border-bottom:1px solid var(--blue);padding-bottom:2px;word-break:break-all}
 
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
+  .hero .wide > *,.shelf-wall .box,.rv,.rv-stagger > *{opacity:1;transform:none}.pic img{transform:none}}
