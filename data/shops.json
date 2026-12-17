@@ -1,0 +1,1266 @@
+[
+{
+"pref": "北海道",
+"city": "小樽市",
+"name": "がたんごとん",
+"addr": "北海道小樽市塩谷2丁目41-5",
+"url": "gatan-goton-shop.com",
+"note": ""
+},
+{
+"pref": "北海道",
+"city": "札幌市北区",
+"name": "seesaw books",
+"addr": "北海道札幌市北区北18条西4丁目1-7",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "北海道",
+"city": "旭川市",
+"name": "sunao books",
+"addr": "北海道旭川市常盤通1丁目 道北経済センター1F cafe sunao内",
+"url": "bccks.jp",
+"note": ""
+},
+{
+"pref": "北海道",
+"city": "札幌市中央区",
+"name": "ぷらっとBOOK",
+"addr": "北海道札幌市中央区南4条東3丁目19",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "北海道",
+"city": "千歳市",
+"name": "Cafe and Gallery 紡ぎ",
+"addr": "北海道千歳市桂木1丁目1-9",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "北海道",
+"city": "札幌市中央区",
+"name": "よはくの本やさん",
+"addr": "札幌市中央区南4条西14丁目1-24",
+"url": "Instagram",
+"note": "2026-10追加"
+},
+{
+"pref": "青森県",
+"city": "八戸市",
+"name": "GERONIMO",
+"addr": "青森県八戸市十六日町48-3 本多ビル2F",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "岩手県",
+"city": "一関市",
+"name": "tsugibooksTEN.",
+"addr": "岩手県一関市新大町128",
+"url": "note",
+"note": ""
+},
+{
+"pref": "岩手県",
+"city": "盛岡市",
+"name": "Pono books & time",
+"addr": "岩手県盛岡市大通り3丁目7-9 東北堂ビル2F",
+"url": "www.pono-books.com",
+"note": ""
+},
+{
+"pref": "宮城県",
+"city": "栗原市",
+"name": "六日町ナマケモノ書店",
+"addr": "宮城県栗原市栗駒岩ケ崎六日町56",
+"url": "slothbooks.stores.jp",
+"note": ""
+},
+{
+"pref": "宮城県",
+"city": "気仙沼市",
+"name": "はまらいんBOOKS",
+"addr": "宮城県気仙沼市南町海岸1-11 PIER7 1階",
+"url": "Instagram",
+"note": "2026-10追加"
+},
+{
+"pref": "秋田県",
+"city": "秋田市",
+"name": "程々 書店＆シェア型書店",
+"addr": "秋田県秋田市中通4丁目7-35 秋田市民市場1階",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "秋田県",
+"city": "秋田市",
+"name": "ちいさな本屋 星々（ほしぼし）",
+"addr": "秋田県秋田市手形字山崎44-7",
+"url": "instagram.com/honya_hoshiboshi",
+"note": "2026-10追加"
+},
+{
+"pref": "山形県",
+"city": "山形市",
+"name": "インコブンコ",
+"addr": "山形県山形市七日町4丁目3-30",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "茨城県",
+"city": "守谷市",
+"name": "メクリバmeBOOKS",
+"addr": "茨城県守谷市百合ケ丘3丁目2670",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "栃木県",
+"city": "小山市",
+"name": "スローテンポ書店",
+"addr": "栃木県小山市中央町3-7-1",
+"url": "slowtempo1.web.fc2.com",
+"note": ""
+},
+{
+"pref": "栃木県",
+"city": "宇都宮市",
+"name": "KMGW BOOKS",
+"addr": "栃木県宇都宮市曲師町4-11-1",
+"url": "X",
+"note": ""
+},
+{
+"pref": "栃木県",
+"city": "那須郡那須町",
+"name": "PUNTO",
+"addr": "栃木県那須郡那須町豊原丙1340",
+"url": "punto.jp",
+"note": ""
+},
+{
+"pref": "栃木県",
+"city": "宇都宮市",
+"name": "Roji by KMGW BOOKS",
+"addr": "栃木県宇都宮市中央本町1-8 文化交流拠点「のんき」1F",
+"url": "tochinavi.net",
+"note": "2026-10追加"
+},
+{
+"pref": "栃木県",
+"city": "宇都宮市",
+"name": "ちえのき（らぼひるね2階）",
+"addr": "栃木県宇都宮市中戸祭1丁目",
+"url": "instagram.com/hirune.books",
+"note": "2026-10追加"
+},
+{
+"pref": "群馬県",
+"city": "館林市",
+"name": "館林NEW ROTARY",
+"addr": "群馬県館林市本町2-3-1 TPE2F/3F",
+"url": "X",
+"note": ""
+},
+{
+"pref": "埼玉県",
+"city": "北本市",
+"name": "ブクブク荘",
+"addr": "埼玉県北本市中央1丁目109 清水コーポ・B 103 小声書房内",
+"url": "X",
+"note": ""
+},
+{
+"pref": "埼玉県",
+"city": "熊谷市",
+"name": "太原堂（たいげんどう）",
+"addr": "埼玉県熊谷市本町1-180",
+"url": "www.taigendo.net",
+"note": ""
+},
+{
+"pref": "埼玉県",
+"city": "熊谷市",
+"name": "本と喫茶 夢中飛行",
+"addr": "（太原堂の記載に続く）",
+"url": "muchu-hiko.com",
+"note": ""
+},
+{
+"pref": "埼玉県",
+"city": "川越市",
+"name": "つまずく本屋ホォル",
+"addr": "埼玉県川越市霞ケ関北4丁目22-13",
+"url": "hoorubooks.wixsite.com",
+"note": "シェア本棚名「書-店街」"
+},
+{
+"pref": "埼玉県",
+"city": "さいたま市中央区",
+"name": "でこぼこ書店",
+"addr": "埼玉県さいたま市中央区上落合7丁目10-39",
+"url": "decoboco-books.shopinfo.jp",
+"note": ""
+},
+{
+"pref": "埼玉県",
+"city": "草加市",
+"name": "さいかちどブンコ",
+"addr": "埼玉県草加市八幡町794",
+"url": "saikachido-bunko.com",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "千葉市稲毛区",
+"name": "いとなみ書店",
+"addr": "千葉県千葉市稲毛区緑町1丁目11-9-02号室",
+"url": "itonami-chiba.com",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "館山市",
+"name": "風六堂",
+"addr": "千葉県館山市北条1808",
+"url": "kazenotoshoshitsu.net",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "千葉市若葉区",
+"name": "都賀の台るほん",
+"addr": "千葉市若葉区都賀の台4-11-2 都賀の台カシス2F",
+"url": "tsuganodairuhon.com",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "佐倉市",
+"name": "サクラdeブックス",
+"addr": "千葉県佐倉市新町215",
+"url": "sakura-de-books.1web.jp",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "市川市",
+"name": "fish and books azumaya",
+"addr": "千葉県市川市真間4-4-6",
+"url": "www.azumayabooks.com",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "市川市",
+"name": "ほんとひとやすみ 甲羅文庫",
+"addr": "千葉県市川市市川南2-9-35",
+"url": "Facebook",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "市川市",
+"name": "わたしのほけんしつ yo-ha-ku",
+"addr": "千葉県市川市真間2丁目16-12",
+"url": "www.yo-ha-ku.jp",
+"note": ""
+},
+{
+"pref": "千葉県",
+"city": "流山市",
+"name": "えにしの本屋",
+"addr": "千葉県流山市江戸川台西2丁目183",
+"url": "sites.google.com",
+"note": "2026-10追加"
+},
+{
+"pref": "東京都",
+"city": "三鷹市",
+"name": "蓬BOOKS",
+"addr": "東京都三鷹市下連雀4-15-33 三鷹プラーザ日生三鷹マンション2F",
+"url": "yomogibooks.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "世田谷区",
+"name": "100人の本屋さん",
+"addr": "東京都世田谷区若林4-25-14 コーナー松陰2F",
+"url": "shoin-wakamatsu.sakura.ne.jp",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "世田谷区",
+"name": "BOOKSHOP TRAVELLER",
+"addr": "東京都世田谷区祖師谷1丁目9-14",
+"url": "traveller.bookshop-lover.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "世田谷区",
+"name": "肉球箱屋 Garden-Variety",
+"addr": "東京都世田谷区砧5-23-8 板倉ハイツ1F",
+"url": "",
+"note": "2026-10追加"
+},
+{
+"pref": "東京都",
+"city": "千代田区",
+"name": "CuBookGallery",
+"addr": "千代田区霞が関3-2-3 霞が関コモンゲート アネックス1階",
+"url": "www.kk2.ne.jp",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "千代田区",
+"name": "PASSAGE by ALL REVIEWS",
+"addr": "東京都千代田区神田神保町1丁目15-3 サンサイド神保町1F",
+"url": "passage.allreviews.jp",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "千代田区",
+"name": "PASSAGE SOLIDA",
+"addr": "東京都千代田区神田神保町1丁目9-20 Shonengaho-2ビル1-2F",
+"url": "passage.allreviews.jp",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "千代田区",
+"name": "ほんまる神保町",
+"addr": "東京都千代田区神田神保町2-23-5 北井ビル1F/B1",
+"url": "www.honmaru.me",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "千代田区",
+"name": "ブックカフェ二十世紀",
+"addr": "東京都千代田区神田神保町2-5-4",
+"url": "jimbo20seiki.wixsite.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "千代田区",
+"name": "猫の本棚",
+"addr": "東京都千代田区西神田2-2-6-102",
+"url": "nekohon.tokyo",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "台東区",
+"name": "透明書店",
+"addr": "東京都台東区寿3丁目13-14 1F",
+"url": "tomei-boookstore.square.site",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "品川区",
+"name": "フロナカ書店街",
+"addr": "東京都品川区小山6-7-2",
+"url": "245tokyoyokujo.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "国立市",
+"name": "新月社（小鳥書房アパートメント1階）",
+"addr": "東京都国立市富士見台1丁目8-15-1F",
+"url": "note",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "墨田区",
+"name": "踏切長屋 カンカンバコヤ",
+"addr": "東京都墨田区文花3-2-1",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "大田区",
+"name": "みんたな",
+"addr": "東京都大田区北千束3丁目15-16",
+"url": "min-tana.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "大田区",
+"name": "ノミガワスタジオ（ブックスタジオ）",
+"addr": "東京都大田区池上4丁目11-1 第五朝日ビル",
+"url": "bookstudio.storeinfo.jp",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "文京区",
+"name": "シェア型書店本郷（ほんのさと）BOOK BRIDGE",
+"addr": "東京都文京区本郷2丁目30-9",
+"url": "libris001.bubbleapps.io",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "文京区",
+"name": "出発点",
+"addr": "東京都文京区湯島2-5-6 清水ビル2階",
+"url": "shuppatsuten.jp",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "新宿区",
+"name": "PASSAGE RIVE GAUCHE",
+"addr": "東京都新宿区市谷船河原町15 日仏学院内",
+"url": "passage.allreviews.jp",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "日野市",
+"name": "books & place LAMP",
+"addr": "東京都日野市日野本町7-10-6 2階",
+"url": "bap-lamp2025.amebaownd.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "日野市",
+"name": "南と華堂（なんとかどう）",
+"addr": "東京都日野市南平6-17-10",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "杉並区",
+"name": "BOOKSELLER CLUB",
+"addr": "東京都杉並区西荻南3-4-5 BREWBOOKS店内",
+"url": "www.brewbooks.net",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "杉並区",
+"name": "そぞろ書房",
+"addr": "東京都杉並区高円寺南3-49-12 セブンハウス202号室",
+"url": "linktr.ee",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "杉並区",
+"name": "一冊本屋 青い小窓",
+"addr": "東京都杉並区本天沼1-1-1",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "杉並区",
+"name": "人人書店",
+"addr": "東京都杉並区高円寺北2丁目12-5 芳山ハイム1階",
+"url": "Instagram",
+"note": "2026-10追加"
+},
+{
+"pref": "東京都",
+"city": "杉並区",
+"name": "本店・本屋の実験室／本の長屋",
+"addr": "東京都杉並区高円寺北3-5-17",
+"url": "honnonagaya-honten.com",
+"note": "本の長屋を統合"
+},
+{
+"pref": "東京都",
+"city": "武蔵野市",
+"name": "ブックマンション",
+"addr": "東京都武蔵野市吉祥寺本町4丁目1-15 1階東側",
+"url": "",
+"note": "2025-03移転"
+},
+{
+"pref": "東京都",
+"city": "渋谷区",
+"name": "渋谷〇〇書店",
+"addr": "東京都渋谷区渋谷2-21-1 渋谷ヒカリエ8階",
+"url": "www.hikarie8.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "狛江市",
+"name": "コマエブックスタンド HACO",
+"addr": "東京都狛江市東和泉1-20-2 永光ビル3F",
+"url": "Instagram",
+"note": "2026-10追加"
+},
+{
+"pref": "東京都",
+"city": "立川市",
+"name": "狐弾亭",
+"addr": "東京都立川市羽衣町1-21-2",
+"url": "note",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "練馬区",
+"name": "アンドエス よりみち百貨店",
+"addr": "東京都練馬区上石神井三丁目19番5-110 アンドエス",
+"url": "shakujiiands.wixsite.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "荒川区",
+"name": "西日暮里 BOOKAPARTMENT",
+"addr": "東京都荒川区西日暮里5-21-1 西日暮里スクランブル1F",
+"url": "hagiso.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "調布市",
+"name": "1000+1BOOKsセンイチブックス",
+"addr": "東京都調布市仙川町1-19-24 リヴェール仙川202",
+"url": "senichibooks.com",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "豊島区",
+"name": "HIRAKU書店",
+"addr": "東京都豊島区上池袋2-2-15",
+"url": "www.hiraku.community",
+"note": ""
+},
+{
+"pref": "東京都",
+"city": "足立区",
+"name": "共同書店 編境",
+"addr": "東京都足立区千住仲町44-11",
+"url": "",
+"note": "移転"
+},
+{
+"pref": "神奈川県",
+"city": "川崎市高津区",
+"name": "しんちの本棚",
+"addr": "川崎市高津区二子2-8-8 駄菓子の木村屋の奥",
+"url": "shinchihon.hp.peraichi.com",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "横浜市中区",
+"name": "LOCAL BOOK STORE kita.",
+"addr": "神奈川県横浜市中区日本大通 神奈川県住宅供給公社ビル1F",
+"url": "kitabooks.jp",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "横浜市南区",
+"name": "本屋象の旅",
+"addr": "横浜市南区浦舟町1-1-39",
+"url": "zounotabi.com",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "横浜市港北区",
+"name": "本と吉日（ほんときちじつ）",
+"addr": "神奈川県横浜市港北区日吉本町1丁目18-29",
+"url": "hiyoshi.hontokichijitsu.workers.dev",
+"note": "2026-10追加"
+},
+{
+"pref": "神奈川県",
+"city": "横浜市鶴見区",
+"name": "ラムリア",
+"addr": "横浜市鶴見区佃野町23-40",
+"url": "ramuria.bessou.space",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "相模原市中央区",
+"name": "サニーデイリング",
+"addr": "神奈川県相模原市中央区淵野辺1-13-12",
+"url": "Instagram",
+"note": "2026-10追加"
+},
+{
+"pref": "神奈川県",
+"city": "相模原市南区",
+"name": "二橋亭",
+"addr": "神奈川県相模原市南区相南4-1-31 二の橋書店内",
+"url": "nikyoutei.jp",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "茅ヶ崎市",
+"name": "ハリネズミの本棚",
+"addr": "神奈川県茅ヶ崎市松浪2丁目9-27",
+"url": "hedgehog24book.wixsite.com",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "茅ヶ崎市",
+"name": "話せる本屋とまり木",
+"addr": "神奈川県茅ヶ崎市矢畑1290",
+"url": "www.sharebooks-tomarigi.com",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "藤沢市",
+"name": "シェア型本屋&カフェBOOKY",
+"addr": "藤沢市柄沢158",
+"url": "booky.jp",
+"note": ""
+},
+{
+"pref": "神奈川県",
+"city": "足柄下郡真鶴町",
+"name": "道草書店",
+"addr": "神奈川県足柄下郡真鶴町岩259-1",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "新潟県",
+"city": "新潟市中央区",
+"name": "今時書店",
+"addr": "新潟県新潟市中央区花町1985 幸ビル1F",
+"url": "things-niigata.jp",
+"note": "2026-10追加"
+},
+{
+"pref": "新潟県",
+"city": "新潟市東区",
+"name": "みなと図書館｜おとなりカフェFu.",
+"addr": "新潟県新潟市東区長者町15-25",
+"url": "instagram.com/fu_minatosho",
+"note": "2026-10追加・一箱本棚オーナー制図書館"
+},
+{
+"pref": "新潟県",
+"city": "東蒲原郡阿賀町",
+"name": "しごと・まなび場 with ブックカフェ「風舟」",
+"addr": "新潟県東蒲原郡京ノ瀬4851",
+"url": "kazafune.fun",
+"note": ""
+},
+{
+"pref": "富山県",
+"city": "滑川市",
+"name": "売薬さんの本棚",
+"addr": "富山県滑川市田中新町39番地5",
+"url": "baiyaku.jp",
+"note": ""
+},
+{
+"pref": "福井県",
+"city": "鯖江市",
+"name": "きねの書店",
+"addr": "福井県鯖江市大倉町（A-BASE内）",
+"url": "",
+"note": "2026-10追加"
+},
+{
+"pref": "長野県",
+"city": "北佐久郡軽井沢町",
+"name": "森の本屋 軽井沢",
+"addr": "長野県北佐久郡軽井沢町軽井沢386-4",
+"url": "morinohonya.base.shop",
+"note": ""
+},
+{
+"pref": "長野県",
+"city": "大町市",
+"name": "本と茶 TOBIRA-扉-",
+"addr": "長野県大町市大町3245",
+"url": "www.tobirabooks.com",
+"note": ""
+},
+{
+"pref": "長野県",
+"city": "北安曇郡白馬村",
+"name": "Re:Public Books",
+"addr": "長野県北安曇郡白馬村北城7078",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "静岡県",
+"city": "焼津市",
+"name": "みんなの図書館さんかく",
+"addr": "静岡県焼津市栄町3-3-33",
+"url": "www.sancacu.com",
+"note": "2026-10追加・シェア型図書館"
+},
+{
+"pref": "静岡県",
+"city": "静岡市葵区",
+"name": "ヒガクレ荘",
+"addr": "静岡県静岡市葵区駿河町6-5",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "静岡県",
+"city": "賀茂郡東伊豆町",
+"name": "bookend ヒトハコ古書店",
+"addr": "静岡県賀茂郡東伊豆町稲取1985-5",
+"url": "instagram.com/bookend_izupeninsula",
+"note": "2026-10追加"
+},
+{
+"pref": "愛知県",
+"city": "名古屋市中村区",
+"name": "Nagoya Book CENTER",
+"addr": "名古屋市中村区椿町12-12 ホリエビル1F",
+"url": "nagoya.horiebldg.jp",
+"note": "店内の一角がシェア棚"
+},
+{
+"pref": "愛知県",
+"city": "名古屋市中区",
+"name": "喫茶書房 蔵六湖畔（ぞうろくこはん）",
+"addr": "愛知県名古屋市中区松原1丁目9-13 フラワーセンター北棟2F 24号室",
+"url": "zourokukohan.com",
+"note": "2026-10追加"
+},
+{
+"pref": "愛知県",
+"city": "名古屋市北区",
+"name": "Lbio Books",
+"addr": "愛知県名古屋市北区志賀町4丁目60-9-23 アーバンラフレ志賀23号棟",
+"url": "lbio.co.jp",
+"note": ""
+},
+{
+"pref": "愛知県",
+"city": "名古屋市千種区",
+"name": "さんぽのわ 心音Books",
+"addr": "名古屋市千種区本山町4丁目74-1 IB本山2F-A",
+"url": "shinon-books.meisho-hp.jp",
+"note": ""
+},
+{
+"pref": "愛知県",
+"city": "岡崎市",
+"name": "シェア型私設図書館＆ワークショップスペース MAYU",
+"addr": "愛知県岡崎市魚町1-23 2F",
+"url": "mayu-rlibrary.com",
+"note": "2026-10追加・シェア型図書館"
+},
+{
+"pref": "愛知県",
+"city": "春日井市",
+"name": "Port Books",
+"addr": "愛知県春日井市勝川町7-37 ネクシティパレッタ1階",
+"url": "note",
+"note": ""
+},
+{
+"pref": "愛知県",
+"city": "瀬戸市",
+"name": "ひとしずく",
+"addr": "愛知県瀬戸市陶生町24",
+"url": "",
+"note": ""
+},
+{
+"pref": "愛知県",
+"city": "豊田市",
+"name": "ゆたか書店",
+"addr": "愛知県豊田市西町",
+"url": "note",
+"note": "2026-10追加"
+},
+{
+"pref": "滋賀県",
+"city": "大津市",
+"name": "コレヤコノBOOKS",
+"addr": "滋賀県大津市長等2-9-7 ナカマチスタジオ内",
+"url": "sites.google.com",
+"note": "2026-10追加・棚主キャンセル待ち"
+},
+{
+"pref": "滋賀県",
+"city": "草津市",
+"name": "とびら文庫",
+"addr": "草津市 旧東海道沿い",
+"url": "instagram.com/tobira_bunko",
+"note": "2026-10追加"
+},
+{
+"pref": "京都府",
+"city": "京都市北区",
+"name": "ひと箱書店",
+"addr": "京都府京都市北区小山下総町53-9 コルネリオビル2F（COVO内）",
+"url": "hitohako.covo.kyoto",
+"note": "2026-10追加"
+},
+{
+"pref": "京都府",
+"city": "京都市上京区",
+"name": "こもれび書店",
+"addr": "京都府京都市上京区養安町242-1 ROOST御所西2階",
+"url": "komorebibook.theshop.jp",
+"note": ""
+},
+{
+"pref": "京都府",
+"city": "京都市左京区",
+"name": "このえば",
+"addr": "京都府京都市左京区吉田近衛町1-13",
+"url": "conoeba-kyoto.studio.site",
+"note": ""
+},
+{
+"pref": "京都府",
+"city": "京都市左京区",
+"name": "一乗寺BOOK APARTMENT",
+"addr": "京都府京都市左京区一乗寺大原田町23-15",
+"url": "ichijojibookapartment.my.canva.site",
+"note": ""
+},
+{
+"pref": "京都府",
+"city": "宇治市",
+"name": "HONBAKO京都宇治",
+"addr": "京都府宇治市宇治宇文字2-38",
+"url": "honbako-cafe.com",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "堺市堺区",
+"name": "シェア型書店makoroplan HONBAKO（堺本店）",
+"addr": "大阪府堺市堺区大仙中町8-2",
+"url": "honbako-cafe.com",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "大阪市中央区",
+"name": "ホトリヲ",
+"addr": "大阪府大阪市中央区本町橋5-2 B1F",
+"url": "hoto-lio.studio.site",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "大阪市住之江区",
+"name": "本のすみか",
+"addr": "大阪府大阪市住之江区北加賀屋2-4-2 NAGAYArt No.3",
+"url": "note",
+"note": "2026-10追加・店内の一部がシェア棚"
+},
+{
+"pref": "大阪府",
+"city": "大阪市北区",
+"name": "cuebooks osaka",
+"addr": "大阪府大阪市北区堂島1-6-20 堂島アバンザ ジュンク堂書店大阪本店3F",
+"url": "www.maruzenjunkudo.co.jp",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "大阪市北区",
+"name": "水野ゼミの本屋",
+"addr": "大阪市北区西天満5丁目12-16 山口ビル4階401号室",
+"url": "",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "大阪市北区",
+"name": "蒹葭堂-kenkadou-",
+"addr": "大阪府大阪市北区中津3丁目17-5 UPCYCLE中津荘205号室",
+"url": "waon511.jimdofree.com",
+"note": "移転"
+},
+{
+"pref": "大阪府",
+"city": "大阪市旭区",
+"name": "希望をつむぐ本屋さん",
+"addr": "大阪府大阪市旭区千林2丁目15-23",
+"url": "instagram.com/thousand_bi_books",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "大阪市西区",
+"name": "HONBAKO 北堀江",
+"addr": "大阪府大阪市西区北堀江1-11-8",
+"url": "honbako-cafe.com",
+"note": "2026-10追加"
+},
+{
+"pref": "大阪府",
+"city": "大阪市阿倍野区",
+"name": "みつばち古書部",
+"addr": "大阪市阿倍野区昭和町1-6-3",
+"url": "www.irusubunko.com",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "大阪市阿倍野区",
+"name": "書肆七味",
+"addr": "大阪市阿倍野区阿倍野筋3-10-1",
+"url": "www.irusubunko.com",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "大阪市阿倍野区",
+"name": "本屋 亜笠不文律",
+"addr": "大阪府大阪市阿倍野区王子町4-3-18",
+"url": "x.com/agathajuuun",
+"note": "2026-10追加"
+},
+{
+"pref": "大阪府",
+"city": "岸和田市",
+"name": "TOBIRA",
+"addr": "大阪府岸和田市加守町4丁目26-6",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "大阪府",
+"city": "枚方市",
+"name": "BOOKSトビラ屋",
+"addr": "大阪府枚方市茄子作4-27-8 喫茶ポーネ2階",
+"url": "Instagram",
+"note": "2026-10追加"
+},
+{
+"pref": "大阪府",
+"city": "枚方市",
+"name": "まとも書房",
+"addr": "大阪府枚方市枚方元町4-70 白-2",
+"url": "matomo-shobo.com",
+"note": "2026-10改装で一時休業"
+},
+{
+"pref": "大阪府",
+"city": "池田市",
+"name": "ささやき書店",
+"addr": "大阪府池田市姫室町9-14",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "兵庫県",
+"city": "姫路市",
+"name": "鍛治六",
+"addr": "兵庫県姫路市網干区新在家644",
+"url": "kaji-roku.com",
+"note": ""
+},
+{
+"pref": "兵庫県",
+"city": "明石市",
+"name": "シェア本棚明石",
+"addr": "兵庫県明石市魚住町西岡",
+"url": "sbook-s.com",
+"note": "2026-10追加"
+},
+{
+"pref": "兵庫県",
+"city": "洲本市",
+"name": "Book & Coffee coyomi",
+"addr": "兵庫県洲本市五色町鳥飼浦2160",
+"url": "bccoyomi.com",
+"note": ""
+},
+{
+"pref": "兵庫県",
+"city": "神戸市灘区",
+"name": "たびたび書店",
+"addr": "兵庫県神戸市灘区水道筋6（水道筋商店街）",
+"url": "tabitabihon.base.shop",
+"note": "2026-10追加"
+},
+{
+"pref": "兵庫県",
+"city": "神戸市灘区",
+"name": "本屋わわわ",
+"addr": "神戸市灘区深田町2-1-1",
+"url": "honya-wawawa.com",
+"note": ""
+},
+{
+"pref": "兵庫県",
+"city": "神戸市須磨区",
+"name": "Sobi coffee and books",
+"addr": "兵庫県神戸市須磨区大田町7-3-2 1階",
+"url": "instagram.com/sobi.suma",
+"note": "2026-10追加"
+},
+{
+"pref": "兵庫県",
+"city": "芦屋市",
+"name": "風文庫",
+"addr": "兵庫県芦屋市西山町11-6-303",
+"url": "instagram.com/kazebunko",
+"note": ""
+},
+{
+"pref": "兵庫県",
+"city": "西宮市",
+"name": "シェア型書店・水無月堂",
+"addr": "兵庫県西宮市常磐町1-31",
+"url": "www.minazuki-do.com",
+"note": ""
+},
+{
+"pref": "兵庫県",
+"city": "豊岡市",
+"name": "本と暮らしのあるところ だいかい文庫",
+"addr": "兵庫県豊岡市中央町6-1",
+"url": "daikai-bunko.com",
+"note": ""
+},
+{
+"pref": "奈良県",
+"city": "奈良市",
+"name": "ふうせんかずら",
+"addr": "奈良県奈良市東城戸町32-1",
+"url": "narabook.space",
+"note": "無人＆シェア型"
+},
+{
+"pref": "鳥取県",
+"city": "八頭郡若桜町",
+"name": "本屋 鳥の巣",
+"addr": "鳥取県八頭郡若桜町若桜415",
+"url": "torinosu-wakasa.jimdofree.com",
+"note": ""
+},
+{
+"pref": "鳥取県",
+"city": "米子市",
+"name": "BookYard.&COMO",
+"addr": "鳥取県米子市上福原318",
+"url": "www.bookyard.jp",
+"note": ""
+},
+{
+"pref": "鳥取県",
+"city": "鳥取市",
+"name": "sheep sheep books",
+"addr": "鳥取県鳥取市元町121 定有堂ビル2階",
+"url": "sheepsheepbooks.stores.jp",
+"note": ""
+},
+{
+"pref": "広島県",
+"city": "広島市佐伯区",
+"name": "mina books",
+"addr": "広島県広島市佐伯区皆賀3-8-11",
+"url": "minagarten.jp",
+"note": ""
+},
+{
+"pref": "広島県",
+"city": "江田島市",
+"name": "MIN-NANO BOOKS",
+"addr": "広島県江田島市大柿町大君889-1",
+"url": "sites.google.com",
+"note": ""
+},
+{
+"pref": "山口県",
+"city": "下関市",
+"name": "ブックマンション エルピス下関",
+"addr": "山口県下関市豊浦町大字吉永1716-1",
+"url": "elpis-shimonoseki.today",
+"note": ""
+},
+{
+"pref": "山口県",
+"city": "山口市",
+"name": "HONYAらDO",
+"addr": "山口市道場門前2-3-6 どうもんビル1F",
+"url": "honyarado.jp",
+"note": ""
+},
+{
+"pref": "山口県",
+"city": "宇部市",
+"name": "工夫舎 本と展示とカフェ屋さん（ブックアパートメント）",
+"addr": "宇部市寿町二丁目6-13",
+"url": "koshira-eru.com",
+"note": "拵える運営"
+},
+{
+"pref": "山口県",
+"city": "下関市",
+"name": "梓書店",
+"addr": "山口県下関市田中町8-14",
+"url": "azusashoten.wixsite.com",
+"note": ""
+},
+{
+"pref": "徳島県",
+"city": "徳島市",
+"name": "comxcom古 林檎ノ本箱・カベノ本箱",
+"addr": "徳島市伊月町1-5",
+"url": "comxcom.jp",
+"note": ""
+},
+{
+"pref": "徳島県",
+"city": "徳島市",
+"name": "本や学びやmerkki",
+"addr": "徳島市南田宮3丁目1-30",
+"url": "kirjan-merkki.com",
+"note": ""
+},
+{
+"pref": "香川県",
+"city": "丸亀市",
+"name": "城南書店街",
+"addr": "香川県丸亀市山北町434-1 平井ビル1階",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "香川県",
+"city": "高松市",
+"name": "BIBLIO/BRIC",
+"addr": "香川県高松市常磐町1丁目6-6（BRIC）",
+"url": "www.biblio-studyspace.com",
+"note": "2026-10移転統合・シェア棚継続は未確認"
+},
+{
+"pref": "香川県",
+"city": "善通寺市",
+"name": "ルコルシブックス",
+"addr": "香川県善通寺市上吉田町3-4-18",
+"url": "rukorssibooks.neocities.org",
+"note": ""
+},
+{
+"pref": "香川県",
+"city": "高松市",
+"name": "高松文化棚",
+"addr": "高松市塩上町1-2-7 ミユキビル5F an atelier内",
+"url": "Instagram",
+"note": ""
+},
+{
+"pref": "愛媛県",
+"city": "東温市",
+"name": "駅と文庫",
+"addr": "愛媛県東温市横河原189-8",
+"url": "ekitobooks.theshop.jp",
+"note": ""
+},
+{
+"pref": "高知県",
+"city": "高知市",
+"name": "ひいろ書店",
+"addr": "高知県高知市縄手町13 山下ナワテハイツ",
+"url": "www.hiirosyoten.com",
+"note": ""
+},
+{
+"pref": "福岡県",
+"city": "北九州市八幡西区",
+"name": "ぼくの書店（BOKUNO BOOKS）",
+"addr": "福岡県北九州市八幡西区黒崎5-5-22 撥川こもれびテラス1F",
+"url": "offcial-net.wixsite.com",
+"note": "2026-10追加"
+},
+{
+"pref": "福岡県",
+"city": "福岡市中央区",
+"name": "Matsunoki Book&C",
+"addr": "福岡県福岡市中央区西中洲11-7 明徳ビル2階",
+"url": "note",
+"note": "2026-10追加"
+},
+{
+"pref": "福岡県",
+"city": "福岡市中央区",
+"name": "本と羊",
+"addr": "福岡県福岡市中央区六本松4丁目",
+"url": "",
+"note": "2026-10追加"
+},
+{
+"pref": "福岡県",
+"city": "糟屋郡新宮町",
+"name": "新宮CoCoスクエア ブックマンション",
+"addr": "福岡県糟屋郡新宮町美咲3-1-1 新宮プラザ2F",
+"url": "shingucoco.jp",
+"note": "2026-10追加"
+},
+{
+"pref": "福岡県",
+"city": "糸島市",
+"name": "顔の見える本屋さん",
+"addr": "福岡県糸島市前原中央3-2-14",
+"url": "instagram.com/itoshimahonya",
+"note": ""
+},
+{
+"pref": "宮崎県",
+"city": "宮崎市",
+"name": "ZINE IT! BOOKS",
+"addr": "宮崎県宮崎市広島1丁目12-1",
+"url": "zineit.com",
+"note": ""
+},
+{
+"pref": "沖縄県",
+"city": "国頭郡大宜味村",
+"name": "山ブックス",
+"addr": "沖縄県国頭郡大宜味村喜如嘉2083 喜如嘉翔学校",
+"url": "kijoka-sho.jp",
+"note": ""
+},
+{
+"pref": "沖縄県",
+"city": "那覇市",
+"name": "栄町共同書店",
+"addr": "沖縄県那覇市安里381 座波ビル1-C",
+"url": "linktr.ee",
+"note": ""
+},
+{
+"pref": "沖縄県",
+"city": "那覇市",
+"name": "cuebooks naha",
+"addr": "沖縄県那覇市牧志1-19-29 D-naha（ジュンク堂書店那覇店内）",
+"url": "www.maruzenjunkudo.co.jp",
+"note": "2026-10追加"
+}
+]

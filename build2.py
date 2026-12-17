@@ -9,7 +9,7 @@ e = lambda s: _h.escape(s, quote=True)
 
 # 背表紙：参加した人を足していく（屋号, お店, 色クラス, 形）
 SPINES = [
-    ("工夫舎ブックアパートメント", "山口・宇部", "c6", "wide"),
+    ("工夫舎ブックアパートメント", "山口・宇部", "c6", "wide tall"),
 ]
 # まだ誰もいない棚に、例として並べる背表紙（屋号は入れない。空の背表紙）
 EMPTY = [("c1","" ),("c2","tall"),("c3",""),("c4","short"),("c5",""),("c7","tall"),("c8",""),("c9","short"),("c10",""),("c2",""),("c1","tall"),("c4",""),("c3","short"),("c8",""),("c5","tall"),("c9",""),("c7",""),("c10","short")]
@@ -40,16 +40,16 @@ html = f"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(SITE['name'])}｜シェア型書店の棚主がつながる、オンラインの本棚</title>
 <meta name="description" content="シェア型書店に棚を借りている人、借りていた人、これから借りたい人。ひとりひとりが、ちいさな本屋さん。全国の棚主がつながるオンラインの本棚です。">
-<meta name="claude:search" content="シェア型書店の棚主がつながるオンラインコミュニティ「ちいさな本屋さん」の案内ページ v2。紙の質感に、斜めに重ねた写真と手書きの題、背表紙が並ぶ本棚、部活の一覧、料金、参加の流れ。右端に縦のインデックス。">
+<meta name="claude:search" content="シェア型書店の棚主がつながるオンラインコミュニティ「ちいさな本屋さん」の案内ページ v3。白地に明朝、ヒーロー直下に背表紙の本棚、部活の一覧、料金、参加の流れ。右端に縦のインデックス。">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="v2.css">
 </head>
 <body>
-<div class="hd"><a class="brand" href="/">{e(SITE['name'])}<small>{e(SITE['en'])}</small></a></div>
+<div class="hd"><a class="brand" href="/">{e(SITE['name'])}<small>{e(SITE['en'])}</small></a><a class="hd-cta" href="#plans">参加する</a></div>
 <nav class="idx" aria-label="目次">
 <a href="#top" class="on">トップ<small>TOP</small></a>
 <a href="#tale" class="sp-hide">はじめに<small>ABOUT</small></a>
@@ -60,61 +60,57 @@ html = f"""<!doctype html>
 <a href="#faq" class="sp-hide">質問<small>FAQ</small></a>
 <a href="#join">参加<small>JOIN</small></a>
 </nav>
-<a class="fab" href="#plans"><i></i>棚に並ぶ</a>
+<a class="fab" href="#plans"><i></i>本棚に並ぶ</a>
 
 <main>
 <section class="hero" id="top">
-<div class="stack">
-<span class="sticker a">本を選ぶ人、集まれ</span>
-<img src="img/shelf-window-md.jpg" alt="窓辺の本棚">
-<img src="img/cabinet-md.jpg" alt="木の棚に並ぶ本">
-<img src="img/book-table-md.jpg" alt="テーブルの上の一冊">
-<span class="sticker b">全国どこからでも</span>
-</div>
+<div class="wide">
 <div class="hero-t">
-<h1>ちいさな<br>本屋さん</h1>
-<div><span class="en">{e(SITE['en'])}</span></div>
-<p class="lead">シェア型書店に棚を借りている人、借りていた人、これから借りたい人。<br>ひとりひとりが、ちいさな本屋さん。<br>その人たちが、地域をこえて並ぶ本棚です。</p>
+<h1>ちいさな本屋さん<span class="en">{e(SITE['en'])}</span></h1>
+<p class="lead" style="margin-top:28px">シェア型書店に棚を借りている人、借りていた人、これから借りたい人。<br>ひとりひとりが、ちいさな本屋さん。<br>その人たちが、お店と地域をこえて並ぶ、ひとつの本棚です。</p>
 <div class="cta">
 <a class="btn" href="{e(LINK['pay_500'])}">棚主として参加する<span>いま棚を借りている方　月{t:,}円</span></a>
 <a class="btn ghost" href="{e(LINK['pay_980'])}">オンラインで参加する<span>以前借りていた方・これからの方　月{o:,}円</span></a>
 </div>
 </div>
+<figure class="hero-photo" style="margin:0"><img src="img/cabinet-md.jpg" srcset="img/cabinet-md.jpg 1000w, img/cabinet-lg.jpg 1800w" sizes="(max-width:900px) 100vw, 40vw" alt="木の棚に並ぶ本"><figcaption>工夫舎ブックアパートメント｜山口・宇部</figcaption></figure>
+</div>
+<div class="shelf" id="shelf">
+<div class="shelf-head"><h2>みんなの本棚</h2><p>一冊が、ひとり。参加した人の背表紙が並んでいきます</p></div>
+<div class="books rv">{spines()}</div>
+<div class="shelf-foot"><span>横にスクロールできます</span><span>{len(SPINES)}人が並んでいます（はじまったばかり）</span></div>
+</div>
 </section>
 
-<section class="tale" id="tale"><div class="wide">
+<section class="tale rv" id="tale"><div class="wide">
 <div class="big" aria-hidden="true">本を選ぶ人は、もう本屋さん。</div>
-<p class="rv">棚をひとつ借りて、本を選んで、</p>
-<p class="rv">誰かに手渡している。</p>
-<p class="rv">それはもう、ちいさな本屋さんです。</p>
-<p class="soft rv" style="margin-top:2em">シェア型書店は全国に増えているのに、そのつながりはお店の中で閉じていて、隣の県の棚主が何を選んでいるかは分かりません。棚を手放したあとは、もっと見えなくなる。</p>
+<div>
+<p class="line rv">棚をひとつ借りて、本を選んで、</p>
+<p class="line rv">誰かに手渡している。</p>
+<p class="line rv">それはもう、<br><b>ちいさな本屋さん</b>です。</p>
+<p class="soft rv">シェア型書店は全国に150店をこえました。けれど、そのつながりはお店の中で閉じていて、隣の県の棚主が何を選んでいるかは分かりません。棚を手放したあとは、もっと見えなくなる。</p>
 <p class="soft rv">ここは、その人たちをひとつの本棚に並べなおす場所。いま棚がある人は安く、棚はないけれど続けたい人も入れます。一度どこかのシェア型書店と関わった人は、ずっとここにいられます。</p>
-</div></section>
-
-<section class="shelf-wrap" id="shelf"><div class="wide">
-<h2 class="sec-h rv"><small>SHELF</small>みんなの本棚</h2>
-<p class="sec-lead rv">一冊が、ひとり。参加した人の背表紙がここに並んでいきます。</p>
-<div class="books rv">{spines()}</div>
-<div class="shelf-cap"><span>横にスクロールできます</span><span>{len(SPINES)}人が並んでいます（はじまったばかり）</span></div>
+</div>
+<img src="img/shelf-window-md.jpg" alt="窓辺の本棚">
 </div></section>
 
 <section id="what"><div class="inner">
 <h2 class="sec-h rv"><small>WHAT</small>参加すると、こうなります</h2>
 <ul class="note">
-<li class="rv"><h3>Slackで、全国の棚主と話せる</h3><p>本のこと、棚のこと、つくっているもののこと。地域ごと・テーマごとの部屋で、いつでも。</p></li>
-<li class="rv"><h3>月に一度、オンラインの定例会</h3><p>顔を見て話す時間。遠くの棚主が、何を選んでどう並べているかを聞けます。</p></li>
-<li class="rv"><h3>いつでも使えるZoomの部屋</h3><p>参加者ならだれでも開ける部屋をひとつ置いてあります。読書会でも、つくる会でも。</p></li>
-<li class="rv"><h3>この本棚に、あなたの一冊が並ぶ</h3><p>屋号と、いま（または以前）のお店。全国の棚主の一覧に載ります。</p></li>
-<li class="rv"><h3>本のイベントへの出店案内</h3><p>文藝市庭（山口・宇部）をはじめ、各地のブックイベントの出店枠を、参加者に先に案内します。</p></li>
-<li class="rv"><h3>部活で、一緒につくる</h3><p>ZINE、詩歌、読書会、note。ひとりで棚に並べてきたものを、ここでは一緒につくれます。</p></li>
+<li class="rv"><i>01</i><h3>Slackで、全国の棚主と話せる</h3><p>本のこと、棚のこと、つくっているもののこと。地域ごと・テーマごとの部屋で、いつでも。</p></li>
+<li class="rv"><i>02</i><h3>月に一度、オンラインの定例会</h3><p>顔を見て話す時間。遠くの棚主が、何を選んでどう並べているかを聞けます。</p></li>
+<li class="rv"><i>03</i><h3>いつでも使えるZoomの部屋</h3><p>参加者ならだれでも開ける部屋をひとつ置いてあります。読書会でも、つくる会でも。</p></li>
+<li class="rv"><i>04</i><h3>この本棚に、あなたの一冊が並ぶ</h3><p>屋号と、いま（または以前）のお店。全国の棚主の一覧に載ります。</p></li>
+<li class="rv"><i>05</i><h3>本のイベントへの出店案内</h3><p>文藝市庭（山口・宇部）をはじめ、各地のブックイベントの出店枠を、参加者に先に案内します。</p></li>
+<li class="rv"><i>06</i><h3>部活で、一緒につくる</h3><p>ZINE、詩歌、読書会、note。ひとりで棚に並べてきたものを、ここでは一緒につくれます。</p></li>
 </ul>
 </div></section>
 
-<section id="clubs" style="background:var(--paper-2)"><div class="wide">
+<section id="clubs" class="soft"><div class="wide">
 <h2 class="sec-h rv"><small>CLUBS</small>部活</h2>
 <p class="sec-lead rv">部は参加した人が立てます。最初の6つは、こちらで看板だけ出しておきました。どれも、まだ部員ゼロ。</p>
 <div class="clubs">
-{''.join(f'<div class="club rv"><span class="tag">{e(st)}</span><h3>{e(n)}</h3><p>{e(d)}</p><div class="st">部員 0人</div></div>' for n, d, st in CLUBS)}
+{''.join(f'<div class="club rv"><span class="tag">CLUB</span><h3>{e(n)}</h3><p>{e(d)}</p><div class="st"><b>0</b>人 ・ {e(st)}</div></div>' for n, d, st in CLUBS)}
 </div>
 </div></section>
 
@@ -133,7 +129,7 @@ html = f"""<!doctype html>
 </ul>
 </div></section>
 
-<section id="join" style="background:var(--paper-2)"><div class="wide">
+<section id="join" class="soft"><div class="wide">
 <h2 class="sec-h rv"><small>JOIN</small>5分で、本棚に並びます</h2>
 <ol class="steps">
 <li class="rv"><h3>区分を選んで、申込む</h3><p>名前・メールアドレス・屋号・お店の名前を入力して、カードを登録します。</p></li>
@@ -154,7 +150,7 @@ html = f"""<!doctype html>
 <section class="close"><div class="inner">
 <h2 class="sec-h rv"><small>LAST</small>あなたの一冊を、この本棚に。</h2>
 <p class="rv">どこの店の棚主でも、元・棚主でも。本を選んで人に手渡してきた人なら、もう仲間です。</p>
-<div class="cta rv" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="{e(LINK['pay_500'])}">棚主として参加する<span>月{t:,}円</span></a><a class="btn" href="{e(LINK['pay_980'])}">オンラインで参加する<span>月{o:,}円</span></a></div>
+<div class="cta rv" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="{e(LINK['pay_500'])}">棚主として参加する<span>月{t:,}円</span></a><a class="btn ghost" href="{e(LINK['pay_980'])}">オンラインで参加する<span>月{o:,}円</span></a></div>
 </div></section>
 
 <footer class="ft"><div class="wide">
