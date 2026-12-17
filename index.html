@@ -3,150 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ちいさな本屋さん｜全国の棚主がつながる、オンラインの本棚</title>
-<meta name="description" content="シェア型書店の棚主どうしが、地域をこえてつながるオンラインの本棚。いま棚を借りている人も、以前借りていた人も。">
-<meta name="claude:search" content="シェア型書店の棚主が全国でつながるオンラインコミュニティの案内ページ。参加の区分と月額、できること、参加の流れ、よくある質問が読める。青い壁に本棚の箱が並ぶデザイン。">
+<title>ちいさな本屋さん｜シェア型書店の棚主がつながる、オンラインの本棚</title>
+<meta name="description" content="シェア型書店に棚を借りている人、借りていた人、これから借りたい人。ひとりひとりが、ちいさな本屋さん。全国の棚主がつながるオンラインの本棚です。">
+<meta name="claude:search" content="シェア型書店の棚主がつながるオンラインコミュニティ「ちいさな本屋さん」の案内ページ v2。紙の質感に、斜めに重ねた写真と手書きの題、背表紙が並ぶ本棚、部活の一覧、料金、参加の流れ。右端に縦のインデックス。">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v2.css">
 </head>
-<body class="p-home">
-<header class="hd"><div class="wide">
-<a class="brand" href="index.html">ちいさな本屋さん<small>TINY BOOKSHOPS</small></a>
-<nav class="nav">
-<a href="index.html#about">これは何か</a>
-<a href="index.html#what">できること</a>
-<a href="index.html#who">料金</a>
-<a href="index.html#faq">よくある質問</a>
-<a href="index.html#join">参加する</a>
+<body>
+<div class="hd"><a class="brand" href="/">ちいさな本屋さん<small>TINY BOOKSHOPS</small></a></div>
+<nav class="idx" aria-label="目次">
+<a href="#top" class="on">トップ<small>TOP</small></a>
+<a href="#tale" class="sp-hide">はじめに<small>ABOUT</small></a>
+<a href="#shelf">本棚<small>SHELF</small></a>
+<a href="#what" class="sp-hide">できること<small>WHAT</small></a>
+<a href="#clubs">部活<small>CLUBS</small></a>
+<a href="#plans">料金<small>PLANS</small></a>
+<a href="#faq" class="sp-hide">質問<small>FAQ</small></a>
+<a href="#join">参加<small>JOIN</small></a>
 </nav>
-</div></header>
+<a class="fab" href="#plans"><i></i>棚に並ぶ</a>
 
+<main>
 <section class="hero" id="top">
-<div class="wide">
-<h1>棚は、<br class="sp">お店をこえてつながる。</h1>
-<p class="lead">シェア型書店に一箱の棚を借りている人、借りていた人、これから借りたい人。<br>
-その一人ひとりが、地域をこえて同じ本棚に並ぶ場所です。</p>
-<div class="cta-row">
-<a class="btn solid" href="https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00"><b>棚主として参加する</b><span>いま、どこかの棚を借りている方　月500円</span></a>
-<a class="btn" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01"><b>オンラインで参加する</b><span>以前借りていた方・これからの方　月980円</span></a>
+<div class="stack">
+<span class="sticker a">本を選ぶ人、集まれ</span>
+<img src="img/shelf-window-md.jpg" alt="窓辺の本棚">
+<img src="img/cabinet-md.jpg" alt="木の棚に並ぶ本">
+<img src="img/book-table-md.jpg" alt="テーブルの上の一冊">
+<span class="sticker b">全国どこからでも</span>
 </div>
-<p class="hero-note">入会金なし。いつでもやめられます。</p>
+<div class="hero-t">
+<h1>ちいさな<br>本屋さん</h1>
+<div><span class="en">TINY BOOKSHOPS</span></div>
+<p class="lead">シェア型書店に棚を借りている人、借りていた人、これから借りたい人。<br>ひとりひとりが、ちいさな本屋さん。<br>その人たちが、地域をこえて並ぶ本棚です。</p>
+<div class="cta">
+<a class="btn" href="https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00">棚主として参加する<span>いま棚を借りている方　月500円</span></a>
+<a class="btn ghost" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01">オンラインで参加する<span>以前借りていた方・これからの方　月980円</span></a>
 </div>
-<div class="shelf">
-<div class="shelf-wall"><div class="box"><div class="n">工夫舎ブックアパートメント</div><div class="s">山口・宇部</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box empty"><div class="n">空き</div></div><div class="box you"><div class="n">あなたの箱</div><div class="s">申込むと、ここに並びます</div></div></div>
-<p class="shelf-cap">この棚は、参加した人の数だけ増えていきます</p>
 </div>
 </section>
-<script>
-(function(){var w=document.querySelector('.shelf-wall');if(!w)return;
-function fill(){w.querySelectorAll('.box.pad').forEach(function(x){x.remove()});
- var cols=getComputedStyle(w).gridTemplateColumns.split(' ').length,n=w.children.length,r=n%cols;
- for(var i=0;r&&i<cols-r;i++){var d=document.createElement('div');d.className='box empty pad';d.innerHTML='<div class="n">空き</div>';w.appendChild(d)}}
-fill();addEventListener('resize',fill);
- // 棚に箱を置いていく（読み込み時に一度だけ）
- var boxes=w.querySelectorAll('.box');
- boxes.forEach(function(b,i){b.style.transitionDelay=(Math.min(i,40)*45)+'ms'});
- requestAnimationFrame(function(){requestAnimationFrame(function(){w.classList.add('in')})});
-})();
-// スクロールで現れる
-(function(){var els=document.querySelectorAll('.rv,.rv-stagger');
- if(!('IntersectionObserver' in window)){els.forEach(function(x){x.classList.add('in')});return}
- var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
- els.forEach(function(x){io.observe(x)})})();
-</script>
 
-<section id="about"><div class="wide split">
-<figure class="pic rv"><img src="img/shelf-window-md.jpg" srcset="img/shelf-window-md.jpg 1000w, img/shelf-window-lg.jpg 1800w" sizes="(max-width:760px) 100vw, 42vw" alt="窓辺の本棚に並ぶ本" loading="lazy" decoding="async"></figure>
-<div class="prose">
-<h2 class="sec-h rv"><small>これは何か</small>棚を借りた人だけが入れる、ひとつの本棚</h2>
-<p>シェア型書店は、全国にどんどん増えています。ひとつのお店に、本を選んで並べる人が何十人もいる。でもそのつながりは、お店の中で閉じていて、隣の県のシェア型書店に誰がいるのかは分かりません。</p>
-<p>棚を手放したあとは、もっと見えなくなります。本を選んで人に手渡す面白さを知ってしまった人が、ただの「元・棚主」になって散らばっていく。</p>
-<p>棚をひとつ借りて、本を選んで、誰かに手渡している。それはもう、ちいさな本屋さんです。ちいさな本屋さんは、その人たちを<strong>ひとつの本棚に並べなおす</strong>場所です。いまどこかの棚を借りている人は安く、棚はないけれど続けたい人も入れる。一度でもどこかのシェア型書店と関わった人は、ずっとここにいられます。</p>
-<p>やることは決めていません。本の話をする、ZINEをつくる、詩や短歌を書く、noteを書く、それを一緒にやる。棚主がそれぞれの箱でやってきたことを、ここでは一緒にやれます。</p>
-</div>
+<section class="tale" id="tale"><div class="wide">
+<div class="big" aria-hidden="true">本を選ぶ人は、もう本屋さん。</div>
+<p class="rv">棚をひとつ借りて、本を選んで、</p>
+<p class="rv">誰かに手渡している。</p>
+<p class="rv">それはもう、ちいさな本屋さんです。</p>
+<p class="soft rv" style="margin-top:2em">シェア型書店は全国に増えているのに、そのつながりはお店の中で閉じていて、隣の県の棚主が何を選んでいるかは分かりません。棚を手放したあとは、もっと見えなくなる。</p>
+<p class="soft rv">ここは、その人たちをひとつの本棚に並べなおす場所。いま棚がある人は安く、棚はないけれど続けたい人も入れます。一度どこかのシェア型書店と関わった人は、ずっとここにいられます。</p>
 </div></section>
 
-<div class="band"><figure class="pic rv band-pic"><img src="img/book-table-md.jpg" srcset="img/book-table-md.jpg 1000w, img/book-table-lg.jpg 1800w" sizes="100vw" alt="テーブルに置かれた一冊の本とコーヒー" loading="lazy" decoding="async"></figure>
-<p class="band-cap rv">本を選んで、人に手渡す。その面白さを知ってしまった人たちの場所です。</p></div>
+<section class="shelf-wrap" id="shelf"><div class="wide">
+<h2 class="sec-h rv"><small>SHELF</small>みんなの本棚</h2>
+<p class="sec-lead rv">一冊が、ひとり。参加した人の背表紙がここに並んでいきます。</p>
+<div class="books rv"><div class="spine c6 wide" title="工夫舎ブックアパートメント"><span class="t">工夫舎ブックアパートメント</span><span class="s">山口・宇部</span></div><div class="spine c1 "><span class="t"></span><span class="s"></span></div><div class="spine c2 tall"><span class="t"></span><span class="s"></span></div><div class="spine c3 "><span class="t"></span><span class="s"></span></div><div class="spine c4 short"><span class="t"></span><span class="s"></span></div><div class="spine c5 "><span class="t"></span><span class="s"></span></div><div class="spine c7 tall"><span class="t"></span><span class="s"></span></div><div class="spine c8 "><span class="t"></span><span class="s"></span></div><div class="spine c9 short"><span class="t"></span><span class="s"></span></div><div class="spine c10 "><span class="t"></span><span class="s"></span></div><div class="spine c2 "><span class="t"></span><span class="s"></span></div><div class="spine c1 tall"><span class="t"></span><span class="s"></span></div><div class="spine c4 "><span class="t"></span><span class="s"></span></div><div class="spine c3 short"><span class="t"></span><span class="s"></span></div><div class="spine c8 "><span class="t"></span><span class="s"></span></div><div class="spine c5 tall"><span class="t"></span><span class="s"></span></div><div class="spine c9 "><span class="t"></span><span class="s"></span></div><div class="spine c7 "><span class="t"></span><span class="s"></span></div><div class="spine c10 short"><span class="t"></span><span class="s"></span></div><div class="spine you"><span class="t">あなたの一冊</span><span class="s">申込むと並びます</span></div></div>
+<div class="shelf-cap"><span>横にスクロールできます</span><span>1人が並んでいます（はじまったばかり）</span></div>
+</div></section>
 
 <section id="what"><div class="inner">
-<h2 class="sec-h rv"><small>できること</small>参加すると、こうなります</h2>
-<ul class="list rv-stagger">
-<li><h3>Slackで、全国の棚主と話せる</h3><p>本のこと、棚のこと、つくっているもののこと。地域ごと・テーマごとの部屋で、いつでも。</p></li>
-<li><h3>月に一度、オンラインの定例会</h3><p>顔を見て話す時間。遠くの棚主が、何を選んでどう並べているかを聞けます。</p></li>
-<li><h3>いつでも使えるZoomの部屋</h3><p>参加者ならだれでも開ける部屋をひとつ置いておきます。読書会でも、つくる会でも、勝手に集まってください。</p></li>
-<li><h3>あなたの箱が、この棚に並ぶ</h3><p>屋号と、いま借りているお店（または借りていたお店）、おすすめの本。全国の棚主の一覧に載ります。</p></li>
-<li><h3>本のイベントへの出店案内</h3><p>文藝市庭（山口・宇部）をはじめ、各地のブックイベントの出店枠を、参加者に先に案内します。</p></li>
-<li><h3>一緒につくる</h3><p>ZINE、詩集、短歌、エッセイ。ひとりで箱に並べてきたものを、ここでは一緒につくれます。</p></li>
+<h2 class="sec-h rv"><small>WHAT</small>参加すると、こうなります</h2>
+<ul class="note">
+<li class="rv"><h3>Slackで、全国の棚主と話せる</h3><p>本のこと、棚のこと、つくっているもののこと。地域ごと・テーマごとの部屋で、いつでも。</p></li>
+<li class="rv"><h3>月に一度、オンラインの定例会</h3><p>顔を見て話す時間。遠くの棚主が、何を選んでどう並べているかを聞けます。</p></li>
+<li class="rv"><h3>いつでも使えるZoomの部屋</h3><p>参加者ならだれでも開ける部屋をひとつ置いてあります。読書会でも、つくる会でも。</p></li>
+<li class="rv"><h3>この本棚に、あなたの一冊が並ぶ</h3><p>屋号と、いま（または以前）のお店。全国の棚主の一覧に載ります。</p></li>
+<li class="rv"><h3>本のイベントへの出店案内</h3><p>文藝市庭（山口・宇部）をはじめ、各地のブックイベントの出店枠を、参加者に先に案内します。</p></li>
+<li class="rv"><h3>部活で、一緒につくる</h3><p>ZINE、詩歌、読書会、note。ひとりで棚に並べてきたものを、ここでは一緒につくれます。</p></li>
 </ul>
 </div></section>
 
-<section id="who"><div class="inner mid">
-<h2 class="sec-h rv"><small>料金</small>いま棚があるかどうかで、ふたつ</h2>
-<div class="who rv-stagger">
-<div>
-<h3>いま、棚を借りている</h3>
-<p class="price">500円<small>／月</small></p>
-<p>全国のどのシェア型書店でも。申込のときに、お店の名前を教えてください。</p>
-<a class="btn solid" href="https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00"><b>棚主として参加する</b></a>
+<section id="clubs" style="background:var(--paper-2)"><div class="wide">
+<h2 class="sec-h rv"><small>CLUBS</small>部活</h2>
+<p class="sec-lead rv">部は参加した人が立てます。最初の6つは、こちらで看板だけ出しておきました。どれも、まだ部員ゼロ。</p>
+<div class="clubs">
+<div class="club rv"><span class="tag">募集中</span><h3>ZINE部</h3><p>自分の棚に置く一冊を、つくる。刷るところまで一緒に。</p><div class="st">部員 0人</div></div><div class="club rv"><span class="tag">募集中</span><h3>詩歌部</h3><p>短歌・俳句・詩。月にひとつ出して、読みあう。</p><div class="st">部員 0人</div></div><div class="club rv"><span class="tag">募集中</span><h3>読書会部</h3><p>Zoomの部屋で、月に一冊。選ぶのは持ち回り。</p><div class="st">部員 0人</div></div><div class="club rv"><span class="tag">募集中</span><h3>note部</h3><p>棚のこと、本のことを書く。書いたら貼る。</p><div class="st">部員 0人</div></div><div class="club rv"><span class="tag">募集中</span><h3>選書部</h3><p>テーマをひとつ決めて、全国の棚から一冊ずつ。</p><div class="st">部員 0人</div></div><div class="club rv"><span class="tag">募集中</span><h3>出店部</h3><p>文藝市庭などのブックイベントに、一緒に出る。</p><div class="st">部員 0人</div></div>
 </div>
-<div>
-<h3>以前、借りていた</h3>
-<p class="price">980円<small>／月</small></p>
-<p>棚は手放したけれど、本を選んで手渡すことは続けたい方。</p>
-<a class="btn" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01"><b>オンラインで参加する</b></a>
-</div>
-<div>
-<h3>これから、借りたい</h3>
-<p class="price">980円<small>／月</small></p>
-<p>まだ棚はないけれど、棚主たちの中に入ってみたい方。どこの店が空いているかも分かります。</p>
-<a class="btn" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01"><b>オンラインで参加する</b></a>
-</div>
+</div></section>
+
+<section id="plans"><div class="wide">
+<h2 class="sec-h rv"><small>PLANS</small>料金</h2>
+<p class="sec-lead rv">いま棚があるかどうかで、ふたつ。入会金はありません。</p>
+<div class="plans">
+<div class="plan main rv"><h3>いま、棚を借りている</h3><div class="price">500円<small>／月</small></div><p>全国のどのシェア型書店でも。申込のときに、お店の名前を教えてください。</p><a class="btn" href="https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00">棚主として参加する</a></div>
+<div class="plan rv"><h3>以前、借りていた</h3><div class="price">980円<small>／月</small></div><p>棚は手放したけれど、本を選んで手渡すことは続けたい方。</p><a class="btn" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01">オンラインで参加する</a></div>
+<div class="plan rv"><h3>これから、借りたい</h3><div class="price">980円<small>／月</small></div><p>まだ棚はないけれど、棚主たちの中に入ってみたい方。どこの店が空いているかも分かります。</p><a class="btn" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01">オンラインで参加する</a></div>
 </div>
 <ul class="notes">
-<li>入会金はありません。月額のみ、クレジットカードでのお支払いです。</li>
-<li>解約はいつでもできます。解約した月の末日まで参加でき、日割りの返金はありません。</li>
+<li>月額のみ、クレジットカードでのお支払いです（税込）。</li>
+<li>解約はいつでも。解約した月の末日まで参加でき、日割りの返金はありません。</li>
 <li>棚を手放したときは、980円の区分に切り替えてそのまま続けられます。</li>
 </ul>
 </div></section>
 
-<section id="join"><div class="wide split split-r">
-<div>
-<h2 class="sec-h rv"><small>参加の流れ</small>5分で、棚に並びます</h2>
-<ol class="steps rv-stagger">
-<li><h3>区分を選んで、申込む</h3><p>上のボタンから。名前・メールアドレス・屋号・お店の名前を入力して、カードを登録します。</p></li>
-<li><h3>届いたメールから、Slackに入る</h3><p>お支払いの完了画面とメールに、Slackの招待リンクがあります。</p></li>
-<li><h3>自己紹介の部屋に、ひとこと</h3><p>屋号と、いま（または以前）のお店と、好きな本を一冊。それで、あなたの箱がこの棚に並びます。</p></li>
+<section id="join" style="background:var(--paper-2)"><div class="wide">
+<h2 class="sec-h rv"><small>JOIN</small>5分で、本棚に並びます</h2>
+<ol class="steps">
+<li class="rv"><h3>区分を選んで、申込む</h3><p>名前・メールアドレス・屋号・お店の名前を入力して、カードを登録します。</p></li>
+<li class="rv"><h3>届いたメールから、Slackに入る</h3><p>お支払いの完了画面とメールに、Slackの招待リンクがあります。</p></li>
+<li class="rv"><h3>自己紹介の部屋に、ひとこと</h3><p>屋号と、いま（または以前）のお店と、好きな本を一冊。それで、あなたの一冊がこの本棚に並びます。</p></li>
 </ol>
-</div>
-<figure class="pic rv"><img src="img/cabinet-md.jpg" srcset="img/cabinet-md.jpg 1000w, img/cabinet-lg.jpg 1800w" sizes="(max-width:760px) 100vw, 42vw" alt="本と小物が並ぶ木の棚" loading="lazy" decoding="async"></figure>
 </div></section>
 
 <section id="faq"><div class="inner">
-<h2 class="sec-h rv">よくある質問</h2>
+<h2 class="sec-h rv"><small>FAQ</small>よくある質問</h2>
 <details><summary>「シェア型書店」に決まった定義はありますか</summary><p>ここでは、ひとつのお店の棚を区切って、複数の人がそれぞれ本を選んで売っている形の本屋をそう呼んでいます。「一箱本屋」「棚貸し本屋」「共同書店」など呼び方はさまざまで、どれでも構いません。</p></details>
-<details><summary>棚を借りていることは、どうやって確認しますか</summary><p>申込のときに書いてもらったお店の名前を見るだけで、証明は求めません。信じています。</p></details>
-<details><summary>お店の側（オーナー）も参加できますか</summary><p>できます。棚主としての区分でご参加ください。お店の空き棚や募集の案内も、ここで出せます。</p></details>
-<details><summary>Slackを使ったことがありません</summary><p>招待リンクを開くと、名前とパスワードを決めるだけで入れます。スマホのアプリもあります。はじめの設定は、自己紹介の部屋で聞いてください。</p></details>
-<details><summary>やめたいときは</summary><p>登録したメールアドレスで、お客様ページからいつでも解約できます。その月の末日まで参加でき、翌月から請求が止まります。</p></details>
-<details><summary>海外からも参加できますか</summary><p>できます。いまは日本語だけですが、いずれ。</p></details>
+<details><summary>棚を借りていることは、どうやって確認しますか</summary><p>申込のときに書いてもらったお店の名前を見るだけで、証明は求めません。</p></details>
+<details><summary>お店の側（オーナー）も参加できますか</summary><p>できます。棚主の区分でご参加ください。お店の空き棚や募集の案内も、ここで出せます。</p></details>
+<details><summary>Slackを使ったことがありません</summary><p>招待リンクを開くと、名前とパスワードを決めるだけで入れます。スマホのアプリもあります。</p></details>
+<details><summary>やめたいときは</summary><p>お客様ページからいつでも解約できます。その月の末日まで参加でき、翌月から請求が止まります。</p></details>
 </div></section>
 
-<section class="close"><div class="inner rv">
-<h2>あなたの箱を、この棚に。</h2>
-<p>どこの店の棚主でも、元・棚主でも。本を選んで人に手渡してきた人なら、もう仲間です。</p>
-<div class="cta-row">
-<a class="btn solid" href="https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00"><b>棚主として参加する</b><span>月500円</span></a>
-<a class="btn" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01"><b>オンラインで参加する</b><span>月980円</span></a>
-</div>
+<section class="close"><div class="inner">
+<h2 class="sec-h rv"><small>LAST</small>あなたの一冊を、この本棚に。</h2>
+<p class="rv">どこの店の棚主でも、元・棚主でも。本を選んで人に手渡してきた人なら、もう仲間です。</p>
+<div class="cta rv" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00">棚主として参加する<span>月500円</span></a><a class="btn" href="https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01">オンラインで参加する<span>月980円</span></a></div>
 </div></section>
+
 <footer class="ft"><div class="wide">
 <span>運営　合同会社拵える（シェア型書店 工夫舎ブックアパートメント）</span>
-<span><a href="legal.html">特定商取引法に基づく表記・規約</a>　<a href="legal.html">お問合わせ</a></span>
+<span><a href="legal.html">特定商取引法に基づく表記・規約</a></span>
 </div></footer>
+</main>
+
+<script>
+(function(){
+ var hero=document.querySelector('.hero');requestAnimationFrame(function(){requestAnimationFrame(function(){hero.classList.add('in')})});
+ var els=document.querySelectorAll('.rv');
+ var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+ els.forEach(function(x){io.observe(x)});
+ // 背表紙を順に置く
+ var books=document.querySelector('.books');
+ if(books){books.querySelectorAll('.spine').forEach(function(s,i){s.style.transitionDelay=(i*40)+'ms'})}
+ // 目次の現在地
+ var links=document.querySelectorAll('.idx a'),secs=[];
+ links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)secs.push([s,a])});
+ var io2=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){links.forEach(function(a){a.classList.remove('on')});
+   secs.forEach(function(p){if(p[0]===en.target)p[1].classList.add('on')})}})},{rootMargin:'-40% 0px -50% 0px'});
+ secs.forEach(function(p){io2.observe(p[0])});
+})();
+</script>
 </body>
 </html>
