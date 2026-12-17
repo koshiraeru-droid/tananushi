@@ -14,11 +14,11 @@ SITE = {
 }
 # 決済と招待のリンク（Stripe Payment Link と Slack の招待リンクが出来たら差し替え）
 LINK = {
-    "pay_500": "#pay-500",   # 棚主 月500円
-    "pay_980": "#pay-980",   # オンラインのみ 月980円
+    "pay_500": "https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00",   # 棚主 月500円
+    "pay_980": "https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01",   # オンラインのみ 月980円
     "slack":   "#slack",     # Slack 共有招待リンク
     "zoom":    "#zoom",      # いつでも使える Zoom の部屋
-    "portal":  "#portal",    # Stripe カスタマーポータル（解約・カード変更）
+    "portal":  "https://billing.stripe.com/p/login/4gMaEQ2x3crKfhDdWOe7m00",    # Stripe カスタマーポータル（解約・カード変更）
 }
 PRICE = {"tenant": 500, "online": 980}
 
