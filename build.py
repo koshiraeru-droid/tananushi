@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""となりの棚主（仮）のサイトを書き出す。HTMLは直接編集せず、ここを直して python3 build.py"""
+"""みんなのシェア型書店のサイトを書き出す。HTMLは直接編集せず、ここを直して python3 build.py"""
 import html as _h, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 SITE = {
-    "name": "となりの棚主",          # ← 名前が決まったらここ
-    "en": "TONARI NO TANANUSHI",
+    "name": "みんなのシェア型書店",
+    "en": "ALL SHARE BOOKSTORE",
     "tag": "全国の棚主がつながる、オンラインの本棚",
     "url": "",                       # 独自ドメインが決まったら https://...
     "noindex": True,                 # 公開時に False
