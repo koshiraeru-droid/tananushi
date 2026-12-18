@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:"SM";src:url(file:///tmp/fonts/node_modules/@fontsource/shippori-mincho/files/shippori-mincho-japanese-500-normal.woff2)format('woff2');font-weight:500}
+@font-face{font-family:"SM";src:url(file:///tmp/fonts/node_modules/@fontsource/shippori-mincho/files/shippori-mincho-japanese-600-normal.woff2)format('woff2');font-weight:600}
+@font-face{font-family:"CG";src:url(file:///tmp/fonts/node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-normal.woff2)format('woff2');font-weight:500}
+@font-face{font-family:"CG";src:url(file:///tmp/fonts/node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-normal.woff2)format('woff2');font-weight:600}
+@font-face{font-family:"ZK";src:url(file:///tmp/fonts/node_modules/@fontsource/zen-kaku-gothic-new/files/zen-kaku-gothic-new-japanese-500-normal.woff2)format('woff2');font-weight:500}
+body{margin:0;background:#fff;font-family:"SM";color:#17191D;width:1400px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.cell{height:420px;display:flex;align-items:center;justify-content:center;border:1px solid #eee;position:relative;padding:40px;box-sizing:border-box}
+.cap{position:absolute;left:16px;top:12px;font-family:"ZK";font-size:12px;letter-spacing:.2em;color:#999}
+.blue{color:#1F3FBF}
+.mark{display:inline-block;vertical-align:middle}
+.ja{font-family:"SM";font-weight:500;letter-spacing:.14em;line-height:1;white-space:nowrap}
+.en{font-family:"CG";font-weight:500;letter-spacing:.42em;line-height:1}
+.dark{background:#1F3FBF;color:#fff}
+.dark .blue{color:#fff}
+</style>
+<body>
+<svg width="0" height="0"><defs>
+<symbol id="spines" viewBox="0 0 200 120"><rect x="4" y="52" width="26" height="68" rx="3"/><rect x="36" y="30" width="30" height="90" rx="3"/><rect x="72" y="66" width="22" height="54" rx="3"/><rect x="100" y="44" width="28" height="76" rx="3"/><g transform="rotate(-8 152 90)"><rect x="138" y="52" width="28" height="68" rx="3"/><circle cx="152" cy="34" r="13"/></g><rect x="172" y="62" width="24" height="58" rx="3"/></symbol>
+<symbol id="box" viewBox="0 0 120 120"><rect x="8" y="26" width="104" height="86" rx="4" fill="none" stroke="currentColor" stroke-width="10"/><rect x="26" y="50" width="18" height="50" rx="2"/><rect x="50" y="42" width="20" height="58" rx="2"/><g transform="rotate(10 84 75)"><rect x="76" y="50" width="16" height="50" rx="2"/></g></symbol>
+</defs></svg>
+<div class="grid">
+<div class="cell"><span class="cap">A 横組み（マーク＋和文＋英文）</span>
+ <div style="display:flex;align-items:center;gap:34px"><svg class="mark blue" width="150" height="90" style="fill:currentColor"><use href="#spines"/></svg>
+ <div><div class="ja" style="font-size:54px">ちいさな本屋さん</div><div class="en blue" style="font-size:17px;margin-top:16px;padding-left:4px">TINY BOOKSHOPS</div></div></div></div>
+<div class="cell"><span class="cap">B 縦積み（マーク上・文字下）</span>
+ <div style="text-align:center"><svg class="mark blue" width="170" height="102" style="fill:currentColor"><use href="#spines"/></svg>
+ <div class="ja" style="font-size:40px;margin-top:22px">ちいさな本屋さん</div><div class="en blue" style="font-size:14px;margin-top:14px;padding-left:6px">TINY BOOKSHOPS</div></div></div>
+<div class="cell"><span class="cap">C 文字だけ（看板・フッタ用）</span>
+ <div style="text-align:center"><div class="ja" style="font-size:60px;font-weight:600">ちいさな本屋さん</div><div style="display:flex;align-items:center;gap:14px;justify-content:center;margin-top:18px"><span style="height:1px;width:40px;background:#1F3FBF"></span><span class="en blue" style="font-size:16px">TINY BOOKSHOPS</span><span style="height:1px;width:40px;background:#1F3FBF"></span></div></div></div>
+<div class="cell"><span class="cap">D 縦書き（栞・背表紙・右端インデックス用）</span>
+ <div style="display:flex;gap:28px;align-items:flex-start;height:320px"><div class="ja" style="writing-mode:vertical-rl;font-size:40px;letter-spacing:.2em">ちいさな本屋さん</div><div class="en blue" style="writing-mode:vertical-rl;font-size:13px;letter-spacing:.5em;padding-top:4px">TINY BOOKSHOPS</div></div></div>
+<div class="cell"><span class="cap">E アイコン（SNS・ファビコン）ひと箱</span>
+ <div style="display:flex;gap:40px;align-items:center"><div style="width:160px;height:160px;border-radius:36px;background:#1F3FBF;display:flex;align-items:center;justify-content:center"><svg width="104" height="104" style="color:#fff;fill:#fff"><use href="#box"/></svg></div><div style="width:160px;height:160px;border-radius:36px;background:#fff;border:1px solid #ddd;display:flex;align-items:center;justify-content:center"><svg width="110" height="70" style="fill:#1F3FBF"><use href="#spines"/></svg></div><div style="width:64px;height:64px;border-radius:14px;background:#1F3FBF;display:flex;align-items:center;justify-content:center"><svg width="46" height="28" style="fill:#fff"><use href="#spines"/></svg></div></div></div>
+<div class="cell dark"><span class="cap" style="color:#bcd">F 反転（青地に白）</span>
+ <div style="display:flex;align-items:center;gap:34px"><svg class="mark" width="150" height="90" style="fill:#fff"><use href="#spines"/></svg>
+ <div><div class="ja" style="font-size:54px;color:#fff">ちいさな本屋さん</div><div class="en" style="font-size:17px;margin-top:16px;padding-left:4px;color:#fff;opacity:.85">TINY BOOKSHOPS</div></div></div></div>
+</div>
+</body>
