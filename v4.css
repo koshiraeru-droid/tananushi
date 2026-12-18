@@ -1,6 +1,6 @@
 /* ちいさな本屋さん v4 ─ 紙の上の、ちいさな本屋さん（白い紙に黒と青の2色刷り） */
 :root{
-  --paper:#FFFFFF; --ink:#1B1B1B; --ink-2:#55575C; --line:#D9D9D6; --soft:#F7F6F2;
+  --paper:#FBFAF6; --ink:#1B1B1B; --ink-2:#55575C; --line:#D9D9D6; --soft:#F7F6F2;
   --blue:#2446B8; --blue-ink:#1A368F; --blue-pale:#EEF1FA; --red:#D8432A; --kraft:#E8DCC4;
   --mincho:"Shippori Mincho B1","Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
   --gothic:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
@@ -12,8 +12,8 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--gothic);font-size:15px;line-height:2;letter-spacing:.03em;-webkit-font-smoothing:antialiased;font-feature-settings:"palt";font-variant-numeric:lining-nums;position:relative}
 /* 紙の目 */
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;mix-blend-mode:multiply;
- background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .33 0 0 0 0 .3 0 0 0 .11 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.95;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .38 0 0 0 0 .35 0 0 0 0 .3 0 0 0 .2 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
@@ -236,3 +236,27 @@ details p{color:var(--ink-2);font-size:14px;margin:0 0 18px 34px;max-width:38em}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv,.hero > .wide > *,.books .spine,.hero-art .hanko{opacity:1;transform:none}
 }
+
+/* ── 手のゆらぎ・インクの乗り ── */
+.ill,.hanko,.brand svg,.okuduke svg,.board svg,.shiori{filter:url(#rough2)}
+.club,.plan,.leaflet,.btn,.spine,.idx a,.fab,.maru,.sec-h small,summary::before,.notebook{filter:url(#rough1)}
+.hero h1,.tale p.line,.sec-h,.plan .price,.club h3{filter:url(#ink)}
+.riso::before{left:3.5px;top:3px;opacity:.55;filter:url(#wobble)}
+.hd .brand svg{filter:url(#rough1)}
+/* 見出しの下に手描きの波線 */
+.sec-h{padding-bottom:10px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='8' viewBox='0 0 120 8'><path d='M0 5 Q10 1 20 5 T40 5 T60 5 T80 5 T100 5 T120 5' fill='none' stroke='%232446B8' stroke-width='1.4' stroke-linecap='round'/></svg>") repeat-x left bottom}
+/* 青いベタにリソの網点と紙目 */
+.close,.plan.main,.spine.b1,.btn.main{position:relative;isolation:isolate}
+.close::before,.plan.main::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.35;mix-blend-mode:screen;
+ background-image:radial-gradient(circle,rgba(255,255,255,.55) .7px,transparent 1.1px);background-size:4px 4px}
+.close::after,.plan.main::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.5;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .1 0 0 0 0 .15 0 0 0 0 .4 0 0 0 .5 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+.close > *,.plan.main > *{position:relative;z-index:1}
+.plan.main::before{inset:auto;top:14px;left:24px;width:12px;height:12px;border-radius:50%;border:1.5px solid #fff;background:var(--blue);opacity:1;mix-blend-mode:normal;background-image:none;z-index:2}
+/* ボタン・短冊の青ベタにも紙目 */
+.btn.main,.spine.b1{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .18 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+/* 画鋲の影・紙の浮き（微妙に） */
+.club{box-shadow:0 1px 0 rgba(27,27,27,.25),0 6px 14px -10px rgba(27,27,27,.35)}
+.club::after{content:"";position:absolute;left:14px;right:14px;bottom:-4px;height:4px;background:transparent;border-bottom:1px solid rgba(27,27,27,.18);transform:rotate(-.4deg)}
+/* 手描きの矢印・書き込みを増やす */
+.note::before{content:"";}

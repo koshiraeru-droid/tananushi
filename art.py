@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """手描き風SVG部品（2色刷り：黒インク＋青インク）"""
-BLUE = "#2446B8"; INK = "#1B1B1B"; RED = "#D8432A"
+BLUE = "#F26B3A"; INK = "#22347A"; RED = "#F26B3A"
 
 def mark(w=160, cls=""):
     """ロゴマーク：背表紙の列、1冊が人。黒版＋青版（版ズレ 1.5px）"""
@@ -50,10 +50,9 @@ def shop(w=260):
  <path d="M58 170 L58 112 Q96 106 130 112 L130 170 Z"/>
  <path d="M58 150 Q94 146 130 150"/>
  <path d="M66 148 L66 126 L78 125 L78 148 M86 148 L86 120 L100 119 L100 148 M106 148 L106 128 L116 126 L116 148 M118 148 L118 112 L128 111 L128 148"/>
- <path d="M112 30 L148 30 L148 56 L112 56 Z M120 30 L120 24 M140 30 L140 24"/>
  <path d="M222 196 L222 180 Q232 176 242 180 L242 196 M232 180 Q228 166 236 158 M232 180 Q238 170 230 160"/>
 </g>
-<text x="130" y="49" text-anchor="middle" font-family="'Shippori Mincho B1','Shippori Mincho',serif" font-size="19" fill="{INK}">本</text>
+<g class="sign"><path d="M112 30 L148 30 L148 56 L112 56 Z M120 30 L120 24 M140 30 L140 24" {st}/><text x="130" y="49" text-anchor="middle" font-family="'Shippori Mincho B1','Shippori Mincho',serif" font-size="19" fill="{INK}">本</text></g>
 </svg>'''
 
 def hands(w=200):

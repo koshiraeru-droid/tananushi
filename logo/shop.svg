@@ -1,10 +1,10 @@
 <svg width="520" height="416" viewBox="0 0 260 208" aria-hidden="true" class="ill">
-<g fill="#2446B8" style="mix-blend-mode:multiply" transform="translate(1.5 1.5)">
+<g fill="#F26B3A" style="mix-blend-mode:multiply" transform="translate(1.5 1.5)">
  <path d="M44 66 L64 66 L62 92 Q53 100 44 92 Z M86 66 L106 66 L104 92 Q95 100 86 92 Z M128 66 L148 66 L146 92 Q137 100 128 92 Z M170 66 L190 66 L188 92 Q179 100 170 92 Z M212 66 L226 66 L224 92 Q218 98 212 92 Z"/>
  <rect x="86" y="120" width="14" height="30"/><rect x="118" y="112" width="10" height="38"/>
  <rect x="112" y="30" width="36" height="26" opacity=".12"/>
 </g>
-<g fill="none" stroke="#1B1B1B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<g fill="none" stroke="#22347A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
  <path d="M18 196 Q130 192 242 196"/>
  <path d="M40 196 L41 94 M220 196 L219 94"/>
  <path d="M28 66 Q130 60 232 66"/>
@@ -14,8 +14,7 @@
  <path d="M58 170 L58 112 Q96 106 130 112 L130 170 Z"/>
  <path d="M58 150 Q94 146 130 150"/>
  <path d="M66 148 L66 126 L78 125 L78 148 M86 148 L86 120 L100 119 L100 148 M106 148 L106 128 L116 126 L116 148 M118 148 L118 112 L128 111 L128 148"/>
- <path d="M112 30 L148 30 L148 56 L112 56 Z M120 30 L120 24 M140 30 L140 24"/>
  <path d="M222 196 L222 180 Q232 176 242 180 L242 196 M232 180 Q228 166 236 158 M232 180 Q238 170 230 160"/>
 </g>
-<text x="130" y="49" text-anchor="middle" font-family="'Shippori Mincho B1','Shippori Mincho',serif" font-size="19" fill="#1B1B1B">本</text>
+<g class="sign"><path d="M112 30 L148 30 L148 56 L112 56 Z M120 30 L120 24 M140 30 L140 24" fill="none" stroke="#22347A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="130" y="49" text-anchor="middle" font-family="'Shippori Mincho B1','Shippori Mincho',serif" font-size="19" fill="#22347A">本</text></g>
 </svg>

@@ -32,6 +32,13 @@ def spines():
 
 board = '<svg viewBox="0 0 1200 14" preserveAspectRatio="none"><path d="M0 4 Q300 2 600 4 T1200 4" stroke="#1B1B1B" stroke-width="2.4" fill="none"/><path d="M4 11 Q300 9 600 11 T1196 11" stroke="#2446B8" stroke-width="1.6" fill="none" opacity=".6"/></svg>'
 
+import json
+SHOPS = json.load(open(os.path.join(HERE, "data", "shops.json"), encoding="utf-8"))
+def ticker():
+    items = "".join(f'<span>{e(x["name"])}<i>{e(x["pref"].replace("県","").replace("府","").replace("都","").replace("北海道","北海道"))}</i></span>' for x in SHOPS)
+    return f'<div class="ticker rv"><span class="lab">全国のシェア型書店 {len(SHOPS)}店（2026年10月時点）</span><div class="lane">{items}{items}</div></div>'
+def circ(txt):
+    return f'<span class="circ">{txt}<svg viewBox="0 0 120 50" preserveAspectRatio="none"><path d="M18 28 C10 8 56 0 86 5 C116 10 120 30 102 40 C82 50 22 48 10 36 C2 26 22 8 52 6"/></svg></span>'
 t, o = PRICE["tenant"], PRICE["online"]
 html = f"""<!doctype html>
 <html lang="ja">
@@ -40,15 +47,22 @@ html = f"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(SITE['name'])}｜シェア型書店の棚主がつながる、オンラインの本棚</title>
 <meta name="description" content="シェア型書店に棚を借りている人、借りていた人、これから借りたい人。ひとりひとりが、ちいさな本屋さん。全国の棚主がつながるオンラインの本棚です。">
-<meta name="claude:search" content="シェア型書店の棚主がつながるオンラインコミュニティ「ちいさな本屋さん」の案内ページ v4。白い紙に黒と青の2色刷り。手描きの店先イラスト、判子、紙の短冊の本棚、画鋲で留めた部活ポスター、値札の料金、入会のしおり、奥付。右端は辞書のツメ。">
+<meta name="claude:search" content="シェア型書店の棚主がつながるオンラインコミュニティ「ちいさな本屋さん」の案内ページ v5。生成りの紙に紺と橙の2色刷り。全国158店の店名が流れる帯、判子を押す動き、揺れる値札、うなずく短冊。手描きの店先イラスト、判子、紙の短冊の本棚、画鋲で留めた部活ポスター、値札の料金、入会のしおり、奥付。右端は辞書のツメ。">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500&family=Cormorant+Garamond:wght@500;600&family=Klee+One:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="v4.css">
+<link rel="stylesheet" href="v5.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="rough1" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="rough2" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4.5" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="11" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.6 -.35" result="m"/><feComposite in="d" in2="m" operator="out" result="o"/><feGaussianBlur in="o" stdDeviation=".25"/></filter>
+<filter id="ink" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="5" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.5 -.3" result="m"/><feComposite in="SourceGraphic" in2="m" operator="out"/></filter>
+<filter id="wobble" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs></svg>
+<div class="tombo tl"></div><div class="tombo tr"></div><div class="tombo bl"></div><div class="tombo br"></div>
 <div class="hd"><a class="brand" href="/">{art.mark(44)}<span>{e(SITE['name'])}<small>{e(SITE['en'])}</small></span></a><a class="hd-cta" href="#plans">→ 参加する</a></div>
 <nav class="idx" aria-label="目次">
 <a href="#top">トップ</a>
@@ -65,8 +79,8 @@ html = f"""<!doctype html>
 <section class="hero" id="top">
 <div class="wide">
 <div class="hero-t">
-<h1><span class="riso" data-t="ちいさな">ちいさな</span><br><span class="riso" data-t="本屋さん">本屋さん</span><span class="en">{e(SITE['en'])}</span></h1>
-<p class="lead">シェア型書店に棚を借りている人、借りていた人、これから借りたい人。<br>ひとりひとりが、ちいさな本屋さん。<br>その人たちが、お店と地域をこえて並ぶ、ひとつの本棚です。</p>
+<h1><span class="ch riso" data-t="ち" style="animation-delay:0.15s;--r:-2deg">ち</span><span class="ch riso" data-t="い" style="animation-delay:0.24s;--r:1.5deg">い</span><span class="ch riso" data-t="さ" style="animation-delay:0.33s;--r:-1deg">さ</span><span class="ch riso" data-t="な" style="animation-delay:0.42s;--r:2deg">な</span><br><span class="ch riso" data-t="本" style="animation-delay:0.51s;--r:-1.5deg">本</span><span class="ch riso" data-t="屋" style="animation-delay:0.60s;--r:1deg">屋</span><span class="ch riso" data-t="さ" style="animation-delay:0.69s;--r:-2deg">さ</span><span class="ch riso" data-t="ん" style="animation-delay:0.78s;--r:1.5deg">ん</span><span class="en">{e(SITE['en'])}</span></h1>
+<p class="lead">シェア型書店に棚を借りている人、借りていた人、これから借りたい人。<br>ひとりひとりが、<span class="mk">ちいさな本屋さん</span>。<br>その人たちが、お店と地域をこえて並ぶ、ひとつの本棚です。</p>
 <p class="note">＊棚を借りた日から、あなたは本屋さん。</p>
 <div class="cta">
 <a class="btn main" href="{e(LINK['pay_500'])}">棚主として参加する<span>いま棚を借りている方　月{t:,}円</span></a>
@@ -81,6 +95,7 @@ html = f"""<!doctype html>
 <div class="board">{board}</div>
 <div class="shelf-foot"><span>← 横にスクロール →</span><span>{len(SPINES)}人が並んでいます（はじまったばかり）</span></div>
 </div>
+{ticker()}
 </section>
 
 <section class="tale rv" id="tale"><div class="wide">
@@ -88,8 +103,8 @@ html = f"""<!doctype html>
 <div>
 <p class="line rv">棚をひとつ借りて、本を選んで、</p>
 <p class="line rv">誰かに手渡している。</p>
-<p class="line rv">それはもう、<br><b>ちいさな本屋さん</b>です。</p>
-<p class="soft rv">シェア型書店は全国に150店をこえました。けれど、そのつながりはお店の中で閉じていて、隣の県の棚主が何を選んでいるかは分かりません。棚を手放したあとは、もっと見えなくなる。</p>
+<p class="line rv">それはもう、<br>{circ("ちいさな本屋さん")}です。</p>
+<p class="soft rv">シェア型書店は全国に<span class="mk">150店をこえました</span>。けれど、そのつながりはお店の中で閉じていて、隣の県の棚主が何を選んでいるかは分かりません。棚を手放したあとは、もっと見えなくなる。</p>
 <p class="soft rv">ここは、その人たちをひとつの本棚に並べなおす場所。いま棚がある人は安く、棚はないけれど続けたい人も入れます。一度どこかのシェア型書店と関わった人は、ずっとここにいられます。</p>
 </div>
 <div class="side rv">{art.hands(380)}<p class="note">＊この一冊、どこの棚から来たんだろう</p></div>
@@ -151,7 +166,7 @@ html = f"""<!doctype html>
 <details><summary>やめたいときは</summary><p>お客様ページからいつでも解約できます。その月の末日まで参加でき、翌月から請求が止まります。</p></details>
 </div></section>
 
-<section class="close"><div class="wide">
+<section class="close rv"><div class="wide">
 <div>
 <h2 class="sec-h rv"><small>LAST</small>あなたの一冊を、この本棚に。</h2>
 <p class="rv">どこの店の棚主でも、元・棚主でも。本を選んで人に手渡してきた人なら、もう仲間です。</p>
@@ -162,7 +177,7 @@ html = f"""<!doctype html>
 
 <footer class="okuduke"><div class="wide">
 {art.mark(72)}
-<dl><dt>発行</dt><dd>合同会社拵える（シェア型書店 工夫舎ブックアパートメント／山口県宇部市）</dd><dt>初版</dt><dd>2026年12月</dd><dt>刷</dt><dd>白い紙に、黒と青の2色</dd></dl>
+<dl><dt>発行</dt><dd>合同会社拵える（シェア型書店 工夫舎ブックアパートメント／山口県宇部市）</dd><dt>初版</dt><dd>2026年12月</dd><dt>刷</dt><dd><span class="chips"><span><i style="background:#22347A"></i>紺</span><span><i style="background:#F26B3A"></i>橙</span><span><i style="background:#F7F3EA"></i>生成りの紙</span></span></dd></dl>
 <a href="legal.html">特定商取引法に基づく表記・規約</a>
 </div></footer>
 </main>
