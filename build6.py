@@ -49,9 +49,8 @@ def short_pref(p): return p.replace("県", "").replace("府", "").replace("都",
 FONTS = "https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"
 
 # 紙の目：SVGノイズを data URI で背景に敷く
-PAPER = ("data:image/svg+xml;utf8," + _h.escape(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .2 0 0 0 0 .17 0 0 0 0 .12 0 0 0 .07 0"/></filter><rect width="240" height="240" filter="url(#n)"/></svg>'
-).replace("#", "%23").replace('"', "'"))
+PAPER = ("data:image/svg+xml;utf8," +
+    "<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25 0 0 0 0 .22 0 0 0 0 .18 0 0 0 .13 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>")
 
 # 紙の下を走る線。少し手の揺れを入れた一本の線。幅1200の座標系で描き、各所で使う
 def thread(y=60, w=1200, seed=0):
