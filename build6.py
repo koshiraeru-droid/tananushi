@@ -95,7 +95,7 @@ def header(root="", members=False):
         nav = """<a href="#about">コンセプト</a><a href="#do">できること</a><a href="shelves">本棚</a><a href="#line">全国の棚</a><a href="#price">料金</a><a href="#flow">参加の流れ</a><a href="#faq">よくある質問</a><a class="cta" href="#join">参加する</a>"""
         sub = SITE["kind"]
     return f"""<header class="hd"><div class="wide">
-<a class="brand" href="{root or './'}"><small>{e(sub)}</small><span>{e(SITE['name'])}</span></a>
+<a class="brand" href="{root or './'}"><small>{e(sub)}</small><img src="{root}img/logo-ink-sm.png" alt="{e(SITE['name'])}" width="600" height="191"></a>
 <button class="menu" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
 <nav class="nav">{nav}</nav>
 </div></header>
@@ -106,7 +106,7 @@ def foot(root=""):
     contact = f'<a href="mailto:{e(m)}">お問合わせ</a>' if m else f'<a href="{root}legal">お問合わせ</a>'
     return f"""<footer class="ft"><div class="wide">
 <div class="colophon">
-<p class="t"><small>{e(SITE['kind'])}</small>{e(SITE['name'])}</p>
+<p class="t"><small>{e(SITE['kind'])}</small><img src="{root}img/logo-ink-sm.png" alt="{e(SITE['name'])}" width="600" height="191"></p>
 <p>運営　合同会社拵える（山口県宇部市・シェア型書店 工夫舎ブックアパートメント）</p>
 <p><a href="{root}legal">特定商取引法に基づく表記・お約束</a>　{contact}　<a href="{root}members">メンバーサイト</a></p>
 </div>
@@ -163,7 +163,7 @@ def page_index():
 <svg class="thread draw" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true"><path d="{thread(210, 1200, 1)}"/></svg>
 <div class="inner">
 <p class="kind rv in">{e(SITE['kind'])}</p>
-<h1 class="name"><span>伏</span><span>線</span></h1>
+<h1 class="name"><img src="img/logo-ink.png" alt="伏線" width="1600" height="510"></h1>
 <p class="en">{e(SITE['en'])}</p>
 <p class="lead">一冊の本に出会うように、誰かと出会う。<br>本を介して人と人が巡り合う、オンラインシェア型書店です。</p>
 <div class="cta-row">
