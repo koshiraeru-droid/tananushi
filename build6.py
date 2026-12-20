@@ -83,7 +83,7 @@ def head(title, desc, page, root=""):
 <link href="{FONTS}" rel="stylesheet">
 <link rel="stylesheet" href="{root}v6.css">
 </head>
-<body class="p-{page}" style="--paper-img:url(&quot;{PAPER}&quot;)">
+<body class="p-{page}">
 """
 
 def header(root="", members=False):
