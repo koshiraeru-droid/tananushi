@@ -3,45 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ようこそ｜ちいさな本屋さん</title>
-<meta name="description" content="参加ありがとうございます。Slackへの入り方。">
-<meta name="claude:search" content="シェア型書店の棚主が全国でつながるオンラインコミュニティの案内ページ。参加の区分と月額、できること、参加の流れ、よくある質問が読める。青い壁に本棚の箱が並ぶデザイン。">
+<title>ようこそ｜伏線</title>
+<meta name="description" content="お支払いが完了しました。メンバーサイトへの入り方。">
+<meta name="claude:search" content="オンラインシェア型書店「伏線」。全国のシェア型書店の棚主がつながるオンラインコミュニティの案内と、合言葉つきのメンバーサイト。生成りの紙に紺と橙、紙の下を一本の線が走る。">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v6.css">
 </head>
-<body class="p-welcome">
+<body class="p-welcome" style="--paper-img:url(&quot;data:image/svg+xml;utf8,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;240&quot; height=&quot;240&quot;&gt;&lt;filter id=&quot;n&quot;&gt;&lt;feTurbulence type=&quot;fractalNoise&quot; baseFrequency=&quot;.9&quot; numOctaves=&quot;2&quot; stitchTiles=&quot;stitch&quot;/&gt;&lt;feColorMatrix values=&quot;0 0 0 0 .2 0 0 0 0 .17 0 0 0 0 .12 0 0 0 .07 0&quot;/&gt;&lt;/filter&gt;&lt;rect width=&quot;240&quot; height=&quot;240&quot; filter=&quot;url(%23n)&quot;/&gt;&lt;/svg&gt;&quot;)">
 <header class="hd"><div class="wide">
-<a class="brand" href="index.html">ちいさな本屋さん<small>TINY BOOKSHOPS</small></a>
-<nav class="nav">
-<a href="index.html#about">これは何か</a>
-<a href="index.html#what">できること</a>
-<a href="index.html#who">料金</a>
-<a href="index.html#faq">よくある質問</a>
-<a href="index.html#join">参加する</a>
-</nav>
+<a class="brand" href="./"><small>オンラインシェア型書店</small><span>伏線</span></a>
+<button class="menu" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+<nav class="nav"><a href="#about">これは何か</a><a href="#do">できること</a><a href="#line">全国の棚</a><a href="#price">料金</a><a href="#flow">参加の流れ</a><a href="#faq">よくある質問</a><a class="cta" href="#join">参加する</a></nav>
 </div></header>
 
-<section class="page"><div class="inner prose">
-<h1>ようこそ、棚へ。</h1>
-<p>お支払いが完了しました。あとはSlackに入るだけです。同じ内容をメールでもお送りしています。</p>
-<h2>1. Slackに入る</h2>
-<div class="kv"><a class="big" href="#slack">Slackの招待リンクを開く</a>
-<p style="margin:10px 0 0;font-size:13.5px;color:var(--muted)">名前は屋号でも本名でも。あとから変えられます。</p></div>
-<h2>2. 自己紹介の部屋に、ひとこと</h2>
-<p>「#自己紹介」に、屋号・いま（または以前）のお店・好きな本を一冊。それであなたの箱がこの棚に並びます。</p>
-<h2>3. Zoomの部屋</h2>
-<div class="kv"><a class="big" href="https://us06web.zoom.us/j/83731245135?pwd=ztk3qmXNBbWZqVmvcvSr465WUkEOfT.1">いつでも使えるZoomの部屋</a>
-<p style="margin:10px 0 0;font-size:13.5px;color:var(--muted)">参加者ならだれでも、いつでも開けます。使うときはSlackでひとこと声をかけてください。</p></div>
+<section class="page"><div class="inner narrow prose">
+<p class="kind">オンラインシェア型書店 伏線</p>
+<h1>線が、一本引かれました。</h1>
+<p>お支払いが完了しました。ここから先はメンバーサイトに書いてあります。</p>
+<div class="kv">
+<p class="lab">メンバーサイトの合言葉</p>
+<p>登録したメールアドレス宛に、合言葉とSlackの招待をお送りします。届くまで少しお待ちください（数分〜、手動でお送りする場合は当日中）。届かないときは迷惑メールを見て、それでもなければ<a class="u" href="legal">お問合わせ</a>へ。</p>
+<a class="btn" href="members">メンバーサイトをひらく</a>
+</div>
+<h2>このあと</h2>
+<ol>
+<li>メンバーサイトの「はじめに」を読む（3分）</li>
+<li>Slackに入り、「#はじめまして」に屋号・お店・好きな本を一冊</li>
+<li>いつでも使えるZoomの部屋のURLを、どこかに控えておく</li>
+</ol>
 <h2>解約・カードの変更</h2>
-<p>お客様ページから、いつでも。登録したメールアドレスを入力すると、ログイン用のリンクが届きます。<br><a href="https://billing.stripe.com/p/login/4gMaEQ2x3crKfhDdWOe7m00" style="border-bottom:1px solid currentColor">お客様ページを開く</a></p>
+<p>お客様ページから、いつでも。登録したメールアドレスを入力すると、ログイン用のリンクが届きます。<br><a class="u" href="https://billing.stripe.com/p/login/4gMaEQ2x3crKfhDdWOe7m00">お客様ページをひらく</a></p>
 </div></section>
 <footer class="ft"><div class="wide">
-<span>運営　合同会社拵える（シェア型書店 工夫舎ブックアパートメント）</span>
-<span><a href="legal.html">特定商取引法に基づく表記・規約</a>　<a href="legal.html">お問合わせ</a></span>
+<div class="colophon">
+<p class="t"><small>オンラインシェア型書店</small>伏線</p>
+<p>運営　合同会社拵える（山口県宇部市・シェア型書店 工夫舎ブックアパートメント）</p>
+<p><a href="legal">特定商取引法に基づく表記・お約束</a>　<a href="legal">お問合わせ</a>　<a href="members">メンバーサイト</a></p>
+</div>
+<svg class="ft-line" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C99.5 20 99.5 22 199 22 C286.0 22 286.0 15 373 15 C454.5 15 454.5 11 536 11 C627.5 11 627.5 27 719 27 C818.5 27 818.5 13 918 13 C1009.0 13 1009.0 28 1100 28 C1150.0 28 1150.0 12 1200 12"/></svg>
 </div></footer>
+<script>
+(function(){
+ var b=document.querySelector('.menu'),n=document.querySelector('.nav');
+ if(b){b.addEventListener('click',function(){var o=document.body.classList.toggle('nav-open');b.setAttribute('aria-expanded',o)});
+ n.addEventListener('click',function(ev){if(ev.target.tagName==='A'){document.body.classList.remove('nav-open');b.setAttribute('aria-expanded',false)}})}
+ var els=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)){els.forEach(function(x){x.classList.add('in')})}
+ else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -10% 0px',threshold:.1});els.forEach(function(x){io.observe(x)})}
+ // 線を引く：見えたら stroke を描く
+ var ls=document.querySelectorAll('svg.draw path');
+ ls.forEach(function(p){var L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ if('IntersectionObserver' in window){var io2=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('go');io2.unobserve(en.target)}})},{threshold:.2});document.querySelectorAll('svg.draw').forEach(function(s){io2.observe(s)})}
+ else{document.querySelectorAll('svg.draw').forEach(function(s){s.classList.add('go')})}
+})();
+</script>
 </body>
 </html>

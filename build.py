@@ -17,7 +17,7 @@ LINK = {
     "pay_500": "https://buy.stripe.com/4gMaEQ2x3crKfhDdWOe7m00",   # 棚主 月500円
     "pay_980": "https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01",   # オンラインのみ 月980円
     "slack":   "#slack",     # Slack 共有招待リンク
-    "zoom":    "https://us06web.zoom.us/j/83731245135?pwd=ztk3qmXNBbWZqVmvcvSr465WUkEOfT.1",      # いつでも使える Zoom の部屋
+    "zoom":    "/members/go/zoom",      # いつでも使える Zoom の部屋
     "portal":  "https://billing.stripe.com/p/login/4gMaEQ2x3crKfhDdWOe7m00",    # Stripe カスタマーポータル（解約・カード変更）
 }
 PRICE = {"tenant": 500, "online": 980}
