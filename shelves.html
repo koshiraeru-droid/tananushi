@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本棚｜伏線</title>
+<meta name="description" content="伏線に参加している人たちの本棚。好きな本と、ひとこと。">
+<meta name="claude:search" content="オンラインシェア型書店「伏線」。全国のシェア型書店の棚主がつながるオンラインコミュニティの案内と、合言葉つきのメンバーサイト。生成りの紙に紺と橙、紙の下を一本の線が走る。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v6.css">
+</head>
+<body class="p-shelves" style="--paper-img:url(&quot;data:image/svg+xml;utf8,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;240&quot; height=&quot;240&quot;&gt;&lt;filter id=&quot;n&quot;&gt;&lt;feTurbulence type=&quot;fractalNoise&quot; baseFrequency=&quot;.9&quot; numOctaves=&quot;2&quot; stitchTiles=&quot;stitch&quot;/&gt;&lt;feColorMatrix values=&quot;0 0 0 0 .2 0 0 0 0 .17 0 0 0 0 .12 0 0 0 .07 0&quot;/&gt;&lt;/filter&gt;&lt;rect width=&quot;240&quot; height=&quot;240&quot; filter=&quot;url(%23n)&quot;/&gt;&lt;/svg&gt;&quot;)">
+<header class="hd"><div class="wide">
+<a class="brand" href="./"><small>オンラインシェア型書店</small><span>伏線</span></a>
+<button class="menu" aria-label="メニュー" aria-expanded="false"><i></i><i></i></button>
+<nav class="nav"><a href="#about">コンセプト</a><a href="#do">できること</a><a href="shelves">本棚</a><a href="#line">全国の棚</a><a href="#price">料金</a><a href="#flow">参加の流れ</a><a href="#faq">よくある質問</a><a class="cta" href="#join">参加する</a></nav>
+</div></header>
+
+<section class="mhero">
+<svg class="thread draw" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130 C109.5 130 109.5 129 219 129 C336.0 129 336.0 132 453 132 C573.5 132 573.5 137 694 137 C765.5 137 765.5 135 837 135 C956.5 135 956.5 128 1076 128 C1138.0 128 1138.0 122 1200 122"/></svg>
+<div class="inner">
+<p class="kind">オンラインシェア型書店 伏線</p>
+<h1>本棚</h1>
+<p class="lead">参加している人たちの本棚。好きな本を数冊と、ひとこと。誰かの本棚を訪ねて、その人の感性に少しだけ触れる。</p>
+</div>
+</section>
+<section class="sec">
+<div class="inner">
+<div class="shelves" id="shelves"><p class="empty rv">まだ本棚はありません。最初の一棚は、あなたのものかもしれません。</p></div>
+<p class="src rv" style="margin-top:50px">本棚に本を並べられるのは参加者だけです。<a href="./#join">参加する</a></p>
+</div>
+</section>
+<script>
+(function(){
+ var api="";if(!api)return;
+ fetch(api).then(function(r){return r.json()}).then(function(j){
+  var list=(j.shelves||[]);if(!list.length)return;var w=document.getElementById('shelves');w.innerHTML='';
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  list.forEach(function(s){var a=document.createElement('article');a.className='shelf in';
+   a.innerHTML='<header><span class="area">'+esc(s.area)+'</span><h3>'+esc(s.owner)+'</h3><p class="shop">'+(s.shop?esc(s.shop):'棚なし・オンライン参加')+'</p></header>'+(s.intro?'<p class="intro">'+esc(s.intro)+'</p>':'')+'<ol class="books">'+(s.books||[]).map(function(b){return '<li><b>'+esc(b.title)+'</b>'+(b.author?'<small>'+esc(b.author)+'</small>':'')+(b.note?'<p>'+esc(b.note)+'</p>':'')+'</li>'}).join('')+'</ol>';w.appendChild(a)});
+ }).catch(function(){});
+})();
+</script>
+<footer class="ft"><div class="wide">
+<div class="colophon">
+<p class="t"><small>オンラインシェア型書店</small>伏線</p>
+<p>運営　合同会社拵える（山口県宇部市・シェア型書店 工夫舎ブックアパートメント）</p>
+<p><a href="legal">特定商取引法に基づく表記・お約束</a>　<a href="legal">お問合わせ</a>　<a href="members">メンバーサイト</a></p>
+</div>
+<svg class="ft-line" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C99.5 20 99.5 22 199 22 C286.0 22 286.0 15 373 15 C454.5 15 454.5 11 536 11 C627.5 11 627.5 27 719 27 C818.5 27 818.5 13 918 13 C1009.0 13 1009.0 28 1100 28 C1150.0 28 1150.0 12 1200 12"/></svg>
+</div></footer>
+<script>
+(function(){
+ var b=document.querySelector('.menu'),n=document.querySelector('.nav');
+ if(b){b.addEventListener('click',function(){var o=document.body.classList.toggle('nav-open');b.setAttribute('aria-expanded',o)});
+ n.addEventListener('click',function(ev){if(ev.target.tagName==='A'){document.body.classList.remove('nav-open');b.setAttribute('aria-expanded',false)}})}
+ var els=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)){els.forEach(function(x){x.classList.add('in')})}
+ else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -10% 0px',threshold:.1});els.forEach(function(x){io.observe(x)})}
+ // 線を引く：見えたら stroke を描く
+ var ls=document.querySelectorAll('svg.draw path');
+ ls.forEach(function(p){var L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ if('IntersectionObserver' in window){var io2=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('go');io2.unobserve(en.target)}})},{threshold:.2});document.querySelectorAll('svg.draw').forEach(function(s){io2.observe(s)})}
+ else{document.querySelectorAll('svg.draw').forEach(function(s){s.classList.add('go')})}
+})();
+</script>
+</body>
+</html>
