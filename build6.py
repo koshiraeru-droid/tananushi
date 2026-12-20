@@ -9,7 +9,7 @@ SITE = {
     "name": "伏線",
     "kind": "オンラインシェア型書店",
     "en": "FUKUSEN — online share-type bookshop",
-    "tag": "どこかの棚で出会ったことが、あとで効いてくる。",
+    "tag": "まだ知らない物語が、ここで重なる",
     "url": "",            # 独自ドメインが決まったら https://fukusen-books.jp など
     "noindex": True,      # 公開時に False
     "mail": os.environ.get("TANANUSHI_MAIL", ""),
@@ -29,6 +29,10 @@ PASSWORD_HINT = "お申し込み後にお送りするメールに書いてあり
 SHOPS = json.load(open(os.path.join(HERE, "data", "shops.json"), encoding="utf-8"))
 MEMBERS = json.load(open(os.path.join(HERE, "data", "members.json"), encoding="utf-8"))
 NOTES = json.load(open(os.path.join(HERE, "data", "notes.json"), encoding="utf-8"))
+SHELVES = json.load(open(os.path.join(HERE, "data", "shelves.json"), encoding="utf-8"))
+SHELF_API = ""        # 本棚データのJSON（Apps Script のウェブアプリURL）。空ならdata/shelves.jsonだけ
+FORM_SHELF = "#form-shelf"   # 本棚登録フォーム（Google フォーム）のURL
+FORM_LEAVE = "#form-leave"   # 休会・退会・変更の申請フォーム
 MEMBER_SHOPS = {m["shop"] for m in MEMBERS if m.get("shop")}
 
 REGIONS = [
@@ -85,10 +89,10 @@ def head(title, desc, page, root=""):
 
 def header(root="", members=False):
     if members:
-        nav = """<a href="#start">はじめに</a><a href="#slack">Slack</a><a href="#zoom">Zoom</a><a href="#list">棚主一覧</a><a href="#notes">伏線ノート</a><a href="#admin">手続き</a><a class="out" href="/members/logout">閉じる</a>"""
+        nav = """<a href="#start">はじめに</a><a href="#shelf">本棚</a><a href="#slack">Slack</a><a href="#zoom">Zoom</a><a href="#list">棚主一覧</a><a href="#notes">伏線ノート</a><a href="#admin">手続き</a><a class="out" href="/members/logout">閉じる</a>"""
         sub = "メンバーサイト"
     else:
-        nav = """<a href="#about">これは何か</a><a href="#do">できること</a><a href="#line">全国の棚</a><a href="#price">料金</a><a href="#flow">参加の流れ</a><a href="#faq">よくある質問</a><a class="cta" href="#join">参加する</a>"""
+        nav = """<a href="#about">コンセプト</a><a href="#do">できること</a><a href="shelves">本棚</a><a href="#line">全国の棚</a><a href="#price">料金</a><a href="#flow">参加の流れ</a><a href="#faq">よくある質問</a><a class="cta" href="#join">参加する</a>"""
         sub = SITE["kind"]
     return f"""<header class="hd"><div class="wide">
 <a class="brand" href="{root or './'}"><small>{e(sub)}</small><span>{e(SITE['name'])}</span></a>
@@ -161,10 +165,10 @@ def page_index():
 <p class="kind rv in">{e(SITE['kind'])}</p>
 <h1 class="name"><span>伏</span><span>線</span></h1>
 <p class="en">{e(SITE['en'])}</p>
-<p class="lead">{e(SITE['tag'])}<br>全国のシェア型書店の棚主が、ひとつの本棚に並ぶ場所です。</p>
+<p class="lead">一冊の本に出会うように、誰かと出会う。<br>本を介して人と人が巡り合う、オンラインシェア型書店です。</p>
 <div class="cta-row">
 <a class="btn" href="#join">参加する<small>月{b:,}円・棚主は{off}円引き</small></a>
-<a class="lnk" href="#about">これは何か、を読む</a>
+<a class="lnk" href="#about">コンセプトを読む</a>
 </div>
 </div>
 <p class="scroll"><span>線をたどる</span></p>
@@ -172,7 +176,16 @@ def page_index():
 
 <section id="about" class="sec">
 <div class="inner">
-<h2 class="h rv"><small>これは何か</small>棚主ひとりひとりが、<br>誰かの伏線になる。</h2>
+<h2 class="h rv"><small>コンセプト</small>まだ知らない物語が、<br>ここで重なる。</h2>
+<div class="concept rv">
+<p>一冊の本に出会うように、誰かと出会う。</p>
+<p>それぞれに異なる人生を歩み、異なる物語を持つ私たち。たまたま好きになった本や、心に残った言葉が、まだ見ぬ誰かとの不思議な縁になることがあるはずです。</p>
+<p>「伏線」は、本を介して人と人が巡り合う、オンラインシェア型書店です。</p>
+<p>自分だけの本棚を持ち、好きな本を並べ、誰かの本棚を訪ねる。本を通じて、その人の感性や価値観、これまでの人生に少しだけ触れてみる。</p>
+<p>何気なく並べた一冊が、いつか大切な誰かとの出会いにつながるかもしれない。</p>
+<p>今日の小さな営みが、これからの人生の伏線になることを願って。</p>
+</div>
+<h3 class="sub rv">棚主ひとりひとりが、誰かの伏線になる。</h3>
 <div class="cols3">
 <div class="col rv"><b>01</b><h3>棚を借りている人は、もう本屋さん</h3><p>全国に{len(SHOPS)}店のシェア型書店があり、その棚のひとつひとつに人がいます。隣の棚の人とは話せても、別の町の棚主とは出会えない。ここは、その人たちが互いに見える場所です。</p></div>
 <div class="col rv"><b>02</b><h3>線は、棚を離れても切れない</h3><p>一度どこかの棚にいた人は、退去したあとも参加できます。棚を持っていなくても、持っていたことのある人も、これから持ちたい人も。線は紙の下を走っていて、見えないだけです。</p></div>
@@ -185,11 +198,12 @@ def page_index():
 <div class="inner">
 <h2 class="h rv"><small>できること</small>参加すると、こうなります</h2>
 <ul class="do">
+<li class="rv"><span class="k">本棚</span><h3>自分だけの本棚</h3><p>このサイトの中に、あなたの本棚ができます。好きな本を並べ、一冊ごとにひとこと。誰かの本棚を訪ねて、その人の感性に少しだけ触れる。</p></li>
 <li class="rv"><span class="k">Slack</span><h3>棚主だけの部屋</h3><p>自己紹介、きょうの棚、つくる、各地の本屋、お知らせ。文章でも写真でも。見るだけの日があっていい。</p></li>
 <li class="rv"><span class="k">Zoom</span><h3>いつでも使える部屋</h3><p>鍵のかかっていないZoomの部屋がひとつ。読書会にも、作業にも、ただ誰かと話したい夜にも。</p></li>
 <li class="rv"><span class="k">往来</span><h3>全国への行き来</h3><p>旅先で、名前を知っている棚主の店に寄る。自分の町に来た人を迎える。線が見えていると、知らない町が知っている町になる。</p></li>
-<li class="rv"><span class="k">ノート</span><h3>伏線ノート</h3><p>「これは、あとで効いてきそう」を置いておく保管庫。Slackに流れていった言葉を、月にいちど拾い上げます。</p></li>
 </ul>
+<p class="note rv" style="margin-top:34px">ほかに、「あとで効いてきそう」を置いておく伏線ノート、月にいちどの読書会など。決まりは「本と人を大切に」だけ。</p>
 </div>
 </section>
 
@@ -233,7 +247,7 @@ def page_index():
 <svg class="flow-line draw" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="{thread(20, 1200, 4)}"/></svg>
 <li class="rv"><b>1</b><h3>申し込む</h3><p>下のボタンから、カードで決済。屋号と、お店の名前（あれば）を書く欄があります。棚主の方はコード <code>{CODE}</code> を忘れずに。</p></li>
 <li class="rv"><b>2</b><h3>合言葉を受け取る</h3><p>決済が終わると、登録したメールアドレスにメンバーサイトの合言葉が届きます。</p></li>
-<li class="rv"><b>3</b><h3>Slackに入る</h3><p>メンバーサイトからSlackへ。「#はじめまして」に、屋号・お店・好きな本を一冊。それで、路線図にあなたの駅が灯ります。</p></li>
+<li class="rv"><b>3</b><h3>本棚をつくる</h3><p>メンバーサイトから、本棚に並べる本を登録。Slackの「#はじめまして」にもひとこと。それで、あなたの本棚がひらき、路線図に駅が灯ります。</p></li>
 </ol>
 </div>
 </section>
@@ -259,6 +273,48 @@ def page_index():
 <p class="tiny rv">決済画面の「プロモーションコード」に <b>{CODE}</b> を入れると、棚主の料金になります。</p>
 </div>
 </section>
+""" + foot()
+
+
+# ───────────────────────── 本棚（公開）
+def shelf_card(s):
+    books = "".join(f'<li><b>{e(b.get("title",""))}</b>{("<small>" + e(b["author"]) + "</small>") if b.get("author") else ""}{("<p>" + e(b["note"]) + "</p>") if b.get("note") else ""}</li>' for b in s.get("books", []))
+    shop = e(s.get("shop","")) if s.get("shop") else "棚なし・オンライン参加"
+    return f"""<article class="shelf rv" id="s-{e(s.get('id',''))}">
+<header><span class="area">{e(s.get('area',''))}</span><h3>{e(s.get('owner',''))}</h3><p class="shop">{shop}</p></header>
+{("<p class=\"intro\">" + e(s["intro"]) + "</p>") if s.get("intro") else ""}
+<ol class="books">{books}</ol>
+</article>"""
+
+def page_shelves():
+    cards = "".join(shelf_card(s) for s in SHELVES)
+    empty = "" if SHELVES else '<p class="empty rv">まだ本棚はありません。最初の一棚は、あなたのものかもしれません。</p>'
+    return head(f"本棚｜{SITE['name']}", "伏線に参加している人たちの本棚。好きな本と、ひとこと。", "shelves") + header() + f"""
+<section class="mhero">
+<svg class="thread draw" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="{thread(130, 1200, 5)}"/></svg>
+<div class="inner">
+<p class="kind">{e(SITE['kind'])} {e(SITE['name'])}</p>
+<h1>本棚</h1>
+<p class="lead">参加している人たちの本棚。好きな本を数冊と、ひとこと。誰かの本棚を訪ねて、その人の感性に少しだけ触れる。</p>
+</div>
+</section>
+<section class="sec">
+<div class="inner">
+<div class="shelves" id="shelves">{cards}{empty}</div>
+<p class="src rv" style="margin-top:50px">本棚に本を並べられるのは参加者だけです。<a href="./#join">参加する</a></p>
+</div>
+</section>
+<script>
+(function(){{
+ var api={json.dumps(SHELF_API)};if(!api)return;
+ fetch(api).then(function(r){{return r.json()}}).then(function(j){{
+  var list=(j.shelves||[]);if(!list.length)return;var w=document.getElementById('shelves');w.innerHTML='';
+  var esc=function(s){{return String(s==null?'':s).replace(/[&<>"]/g,function(c){{return{{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}})}};
+  list.forEach(function(s){{var a=document.createElement('article');a.className='shelf in';
+   a.innerHTML='<header><span class="area">'+esc(s.area)+'</span><h3>'+esc(s.owner)+'</h3><p class="shop">'+(s.shop?esc(s.shop):'棚なし・オンライン参加')+'</p></header>'+(s.intro?'<p class="intro">'+esc(s.intro)+'</p>':'')+'<ol class="books">'+(s.books||[]).map(function(b){{return '<li><b>'+esc(b.title)+'</b>'+(b.author?'<small>'+esc(b.author)+'</small>':'')+(b.note?'<p>'+esc(b.note)+'</p>':'')+'</li>'}}).join('')+'</ol>';w.appendChild(a)}});
+ }}).catch(function(){{}});
+}})();
+</script>
 """ + foot()
 
 # ───────────────────────── 決済後
@@ -357,7 +413,23 @@ def page_members():
 </div>
 </section>
 
-<section id="slack" class="sec band">
+<section id="shelf" class="sec band">
+<div class="inner narrow prose">
+<h2 class="h rv"><small>本棚</small>自分の本棚をつくる</h2>
+<p class="rv">公式サイトの「本棚」に、あなたの棚ができます。好きな本を1〜5冊、一冊ごとにひとこと。本の紹介文というより、「なぜこれが手元にあるのか」を書いてもらえると、その人らしさが出ます。</p>
+<div class="kv rv">
+<a class="btn" href="{e(FORM_SHELF)}" target="_blank" rel="noopener">本棚登録フォームをひらく</a>
+<p class="tiny">フォームの内容は運営が確認してから公開します（翌日〜数日）。並べ替え・入れ替えは、同じフォームから送り直してください。古いものと差し替えます。</p>
+</div>
+<ul class="tips rv">
+<li><b>公開されるもの：</b>屋号（またはお名前）、お店の名前、地域、自己紹介、本と一言。メールアドレスは公開しません。</li>
+<li><b>非公開にしたい項目</b>があれば、フォームの最後の欄に書いてください。</li>
+<li><b>写真は要りません。</b>背表紙の文字だけで並ぶ棚にしています。</li>
+</ul>
+</div>
+</section>
+
+<section id="slack" class="sec">
 <div class="inner narrow prose">
 <h2 class="h rv"><small>Slack</small>部屋の案内</h2>
 <p class="rv">Slackは「チャンネル」という部屋に分かれた掲示板です。LINEのグループが部屋ごとに分かれていると思ってください。全部読まなくていい。自分に関係ある部屋だけ覗けばいい。</p>
@@ -381,7 +453,7 @@ def page_members():
 </div>
 </section>
 
-<section id="zoom" class="sec">
+<section id="zoom" class="sec band">
 <div class="inner narrow prose">
 <h2 class="h rv"><small>Zoom</small>いつでも使える部屋</h2>
 <p class="rv">鍵のかかっていない部屋がひとつあります。運営がいなくても入れます。読書会、作業、ただ話したい夜に。</p>
@@ -397,7 +469,7 @@ def page_members():
 </div>
 </section>
 
-<section id="list" class="sec band">
+<section id="list" class="sec">
 <div class="inner">
 <h2 class="h rv"><small>棚主一覧</small>いま、誰がいるか</h2>
 <p class="note rv">「#はじめまして」に書いてもらった内容から、運営が足していきます。載せたくない項目があれば、運営までDMを。</p>
@@ -405,7 +477,7 @@ def page_members():
 </div>
 </section>
 
-<section id="notes" class="sec">
+<section id="notes" class="sec band">
 <div class="inner narrow">
 <h2 class="h rv"><small>伏線ノート</small>あとで効いてきそうなもの</h2>
 <p class="note rv">Slackに流れていった言葉のうち、「これはあとで回収されそうだ」と思ったものを、月にいちど運営が拾い上げます。回収されたら、そのことも書きます。</p>
@@ -413,11 +485,11 @@ def page_members():
 </div>
 </section>
 
-<section id="admin" class="sec band">
+<section id="admin" class="sec">
 <div class="inner narrow prose">
 <h2 class="h rv"><small>手続き</small>解約・カード変更・ご連絡</h2>
 <dl class="adm rv">
-<dt>解約・カードの変更</dt><dd><a class="u" href="{e(LINK['portal'])}" target="_blank" rel="noopener">お客様ページ（Stripe）</a>から。登録したメールアドレスを入れると、ログイン用のリンクが届きます。解約した月の末日まで参加できます。</dd>
+<dt>解約・カードの変更</dt><dd><a class="u" href="{e(LINK['portal'])}" target="_blank" rel="noopener">お客様ページ（Stripe）</a>から。ひとこと残していきたい方は<a class="u" href="{e(FORM_LEAVE)}" target="_blank" rel="noopener">退会・変更の申請フォーム</a>へ。登録したメールアドレスを入れると、ログイン用のリンクが届きます。解約した月の末日まで参加できます。</dd>
 <dt>棚主になった／棚を離れた</dt><dd>料金は変わりません（棚主割引はそのまま続きます）。棚主一覧の表示だけ直すので、Slackで運営にひとこと。</dd>
 <dt>うまくいかないとき</dt><dd>Slackに入れない、合言葉が通らない、決済のことなど、何でも。Slackの運営宛DMか、<a class="u" href="../legal">お問合わせ</a>から。</dd>
 </dl>
@@ -426,7 +498,7 @@ def page_members():
 """ + foot(root="../")
 
 os.makedirs(os.path.join(HERE, "members"), exist_ok=True)
-for fn, fx in [("index.html", page_index), ("welcome.html", page_welcome), ("legal.html", page_legal), (os.path.join("members", "index.html"), page_members)]:
+for fn, fx in [("index.html", page_index), ("shelves.html", page_shelves), ("welcome.html", page_welcome), ("legal.html", page_legal), (os.path.join("members", "index.html"), page_members)]:
     with open(os.path.join(HERE, fn), "w", encoding="utf-8") as f:
         f.write(fx())
     print("wrote", fn)
