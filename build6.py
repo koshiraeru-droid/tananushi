@@ -15,15 +15,15 @@ SITE = {
     "mail": os.environ.get("TANANUSHI_MAIL", ""),
 }
 LINK = {
-    "pay":    "https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01",   # 月980円の決済リンク（Stripe更新後に差し替え）
+    "pay":    "https://buy.stripe.com/4gMdR22x3ezS1qNf0Se7m01",   # 決済リンク（Stripeを500円に更新したら差し替え）
     # Slack招待・ZoomのURLはリポジトリに置かない。middleware が環境変数 FUKUSEN_SLACK / FUKUSEN_ZOOM へ転送する
     "slack":  "/members/go/slack",
     "zoom":   "/members/go/zoom",
     "portal": "https://billing.stripe.com/p/login/4gMaEQ2x3crKfhDdWOe7m00",
     "list":   "https://note.com/bookresearch/n/n41d6c3b828cc",
 }
-PRICE = {"base": 980, "off": 500}
-CODE = "TANADANUSHI"          # 棚主割のプロモーションコード
+PRICE = {"base": 500, "off": 500}   # 月500円。工夫舎ブックアパートメントの棚主は無料（棚代に含む）
+CODE = ""                     # 2026-12-23 プロモーションコード制は廃止（500円一本）
 PASSWORD_HINT = "お申し込み後にお送りするメールに書いてあります。"
 
 SHOPS = json.load(open(os.path.join(HERE, "data", "shops.json"), encoding="utf-8"))
@@ -156,7 +156,7 @@ def route_map():
 def page_index():
     b, off = PRICE["base"], PRICE["off"]
     return head(f"{SITE['kind']} {SITE['name']}｜{SITE['tag']}",
-                "シェア型書店に棚を借りている人、借りていた人、これから借りたい人。全国の棚主がひとつの本棚に並ぶ、オンラインの場所です。月980円、棚主は500円引き。",
+                "シェア型書店に棚を借りている人、借りていた人、これから借りたい人。全国の棚主がひとつの本棚に並ぶ、オンラインの場所です。月500円。工夫舎ブックアパートメントの棚主は無料。",
                 "home") + header() + f"""
 <section class="hero">
 <svg class="thread draw" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true"><path d="{thread(210, 1200, 1)}"/></svg>
@@ -166,7 +166,7 @@ def page_index():
 <p class="en">{e(SITE['en'])}</p>
 <p class="lead">一冊の本に出会うように、誰かと出会う。<br>本を介して人と人が巡り合う、オンラインシェア型書店です。</p>
 <div class="cta-row">
-<a class="btn" href="#join">参加する<small>月{b:,}円・棚主は{off}円引き</small></a>
+<a class="btn" href="#join">参加する<small>月{b:,}円・工夫舎BAの棚主は無料</small></a>
 <a class="lnk" href="#about">コンセプトを読む</a>
 </div>
 </div>
@@ -198,7 +198,7 @@ def page_index():
 <h2 class="h rv"><small>できること</small>参加すると、こうなります</h2>
 <ul class="do">
 <li class="rv"><span class="k">本棚</span><h3>自分だけの本棚</h3><p>このサイトの中に、あなたの本棚ができます。好きな本を並べ、一冊ごとにひとこと。誰かの本棚を訪ねて、その人の感性に少しだけ触れる。</p></li>
-<li class="rv"><span class="k">Slack</span><h3>棚主だけの部屋</h3><p>自己紹介、きょうの棚、つくる、各地の本屋、お知らせ。文章でも写真でも。見るだけの日があっていい。</p></li>
+<li class="rv"><span class="k">Slack</span><h3>棚主だけの部屋</h3><p>はじめまして、きょうの棚、つくる、各地の本屋、談話室。文章でも写真でも。見るだけの日があっていい。</p></li>
 <li class="rv"><span class="k">Zoom</span><h3>いつでも使える部屋</h3><p>鍵のかかっていないZoomの部屋がひとつ。読書会にも、作業にも、ただ誰かと話したい夜にも。</p></li>
 <li class="rv"><span class="k">往来</span><h3>全国への行き来</h3><p>旅先で、名前を知っている棚主の店に寄る。自分の町に来た人を迎える。線が見えていると、知らない町が知っている町になる。</p></li>
 </ul>
@@ -217,23 +217,23 @@ def page_index():
 
 <section id="price" class="sec band">
 <div class="inner">
-<h2 class="h rv"><small>料金</small>ひとつの料金、ひとつの割引</h2>
+<h2 class="h rv"><small>料金</small>月500円。工夫舎の棚主は、そのまま。</h2>
 <div class="price rv">
 <div class="main">
 <p class="lab">参加費（月額・税込）</p>
 <p class="num"><span class="yen">¥</span>{b:,}</p>
-<p class="per">毎月、同じ日に。入会金はありません。</p>
+<p class="per">毎月、同じ日に。入会金はありません。いつでもやめられます。</p>
 </div>
 <div class="off">
-<p class="lab">いまどこかの棚主なら</p>
-<p class="num"><span class="strike"><svg viewBox="0 0 200 60" preserveAspectRatio="none" class="draw"><path d="M4 32 C60 28 120 36 196 30"/></svg>{b:,}</span><span class="to">→</span><span class="yen">¥</span>{b-off:,}</p>
-<p class="per">申込画面でコードを入れると、ずっと{off}円引き。</p>
-<p class="code">コード <b>{CODE}</b></p>
+<p class="lab">工夫舎ブックアパートメントの棚主</p>
+<p class="num"><span class="yen">¥</span>0</p>
+<p class="per">棚代に含まれています。申込は要りません。運営から招待をお送りします。</p>
 </div>
 </div>
 <ul class="fine rv">
-<li>「棚主」は、いまどこかのシェア型書店に棚を借りている人。自己申告で、確認はしません。</li>
-<li>棚を離れても割引はそのままです。一度どこかの棚にいた人を、同じ仲間として扱いたいからです。</li>
+<li>伏線は、山口県宇部市のシェア型書店「工夫舎ブックアパートメント」がひらいている場所です。工夫舎の棚主は、棚を借りているあいだ、そのまま伏線のメンバーです。</li>
+<li>ほかの町のシェア型書店の棚主も、以前どこかの棚にいた人も、まだ棚を持っていない人も、同じ月{b:,}円。どこの棚主かは、はじめましてのときに教えてください。</li>
+<li>工夫舎の棚を離れたあとも、月{b:,}円で続けられます。一度どこかの棚にいた人を、同じ仲間として扱いたいからです。</li>
 <li>解約はいつでも。解約した月の末日まで参加でき、日割りの返金はありません。</li>
 </ul>
 </div>
@@ -244,7 +244,7 @@ def page_index():
 <h2 class="h rv"><small>参加の流れ</small>5分で、線が一本引けます</h2>
 <ol class="flow">
 <svg class="flow-line draw" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="{thread(20, 1200, 4)}"/></svg>
-<li class="rv"><b>1</b><h3>申し込む</h3><p>下のボタンから、カードで決済。屋号と、お店の名前（あれば）を書く欄があります。棚主の方はコード <code>{CODE}</code> を忘れずに。</p></li>
+<li class="rv"><b>1</b><h3>申し込む</h3><p>下のボタンから、カードで決済。屋号と、お店の名前（あれば）を書く欄があります。工夫舎ブックアパートメントの棚主は、この手続きは要りません。運営から招待が届きます。</p></li>
 <li class="rv"><b>2</b><h3>合言葉を受け取る</h3><p>決済が終わると、登録したメールアドレスにメンバーサイトの合言葉が届きます。</p></li>
 <li class="rv"><b>3</b><h3>本棚をつくる</h3><p>メンバーサイトから、本棚に並べる本を登録。Slackの「#はじめまして」にもひとこと。それで、あなたの本棚がひらき、路線図に駅が灯ります。</p></li>
 </ol>
@@ -254,7 +254,8 @@ def page_index():
 <section id="faq" class="sec band">
 <div class="inner narrow">
 <h2 class="h rv">よくある質問</h2>
-<details class="qa rv"><summary>棚を借りていなくても入れますか</summary><p>入れます。借りていたことのある人も、これから借りたい人も。料金は月{b:,}円です。</p></details>
+<details class="qa rv"><summary>棚を借りていなくても入れますか</summary><p>入れます。借りていたことのある人も、これから借りたい人も。料金は同じ月{b:,}円です。</p></details>
+<details class="qa rv"><summary>工夫舎ブックアパートメントの棚主です</summary><p>申込は要りません。棚代に含まれています。運営（根来）から、合言葉とSlackの招待をお送りします。届いていなければ、店で声をかけてください。</p></details>
 <details class="qa rv"><summary>Slackを使ったことがありません</summary><p>メンバーサイトに、入り方から書き方までの案内があります。LINEのグループが使えれば大丈夫です。</p></details>
 <details class="qa rv"><summary>他のシェア型書店に棚を出せますか</summary><p>棚の相互乗り入れは、いまはありません。ここは人がつながる場所で、棚の仲介はしていません。</p></details>
 <details class="qa rv"><summary>見るだけでもいいですか</summary><p>いいです。書かない月があっていい。ただ、自己紹介だけはお願いしています。誰がいるか分かることが、この場所のいちばんの価値だからです。</p></details>
@@ -267,9 +268,9 @@ def page_index():
 <svg class="thread2 draw" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="{thread(100, 1200, 7)}"/></svg>
 <div class="inner">
 <h2 class="h rv">線を、一本。</h2>
-<p class="rv">月{b:,}円、棚主は{off}円引き。いつでもやめられます。</p>
+<p class="rv">月{b:,}円。いつでもやめられます。工夫舎の棚主は、申込不要です。</p>
 <a class="btn big rv" href="{e(LINK['pay'])}">申し込む<small>カード決済・Stripe</small></a>
-<p class="tiny rv">決済画面の「プロモーションコード」に <b>{CODE}</b> を入れると、棚主の料金になります。</p>
+<p class="tiny rv">決済画面に「屋号」と「お店の名前」の欄があります。いまどこかの棚主の方は、お店の名前を書いてください。</p>
 </div>
 </section>
 """ + foot()
@@ -353,7 +354,7 @@ def page_legal():
 <dt>電話番号</dt><dd>090-8361-7384（お問合わせはメールでお願いします）</dd>
 <dt>メールアドレス</dt><dd>{mail}</dd>
 <dt>サービス名</dt><dd>{e(SITE['kind'])} {e(SITE['name'])}（オンラインコミュニティ）</dd>
-<dt>料金</dt><dd>月額{b:,}円（税込）。シェア型書店の棚主はプロモーションコードの入力で月額{b-off:,}円（{off}円引き）。入会金なし。</dd>
+<dt>料金</dt><dd>月額{b:,}円（税込）。入会金なし。工夫舎ブックアパートメントの棚主は、棚の利用料に含まれるため無料。</dd>
 <dt>料金以外の費用</dt><dd>インターネット接続にかかる通信費はお客様のご負担です。</dd>
 <dt>支払い方法</dt><dd>クレジットカード（Stripe）。申込時に初回分を決済し、以後毎月同じ日に自動で決済されます。</dd>
 <dt>提供時期</dt><dd>決済完了後、登録のメールアドレスにメンバーサイトの合言葉とSlackの招待をご案内します（原則当日中）。</dd>
@@ -438,6 +439,7 @@ def page_members():
 <dt>#伏線</dt><dd>「これ、あとで効いてきそう」を置いておく部屋。読みかけの本、気になった人、まだ形にならない企画。</dd>
 <dt>#つくる</dt><dd>ZINE・詩・短歌・note。何をやってもいい。</dd>
 <dt>#各地の本屋</dt><dd>旅先で寄った店、他の町の棚主への質問。</dd>
+<dt>#談話室</dt><dd>なんでも雑談。「今から作業Zoomできる人」「◯日に宇部に行きます」の声かけも、ここで。</dd>
 <dt>#いつでもズーム</dt><dd>Zoomの部屋を使うときの「いまいます」。</dd>
 <dt>#お知らせ</dt><dd>運営から。返信はスレッドで。</dd>
 </dl>
