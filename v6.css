@@ -222,6 +222,13 @@ svg.draw.go path{stroke-dashoffset:0!important}
 .first li{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:26px 0;border-bottom:1px solid var(--rule)}
 .first b{font-family:var(--latin);font-size:36px;color:var(--line);line-height:1;font-weight:500}
 .first .btn{margin-top:14px}
+.rules{list-style:none;padding:0;margin:0;counter-reset:r}
+.rules li{counter-increment:r;display:grid;grid-template-columns:48px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.rules li::before{content:counter(r,decimal-leading-zero);font-family:var(--latin);font-size:30px;color:var(--line);line-height:1.1;font-weight:500}
+.rules li b{display:block;font-family:var(--serif);font-weight:500;font-size:17px;color:var(--ink);margin:0 0 6px}
+.rules li p{margin:0;font-size:14.5px;color:var(--ink2)}
+.prose .close{text-align:center;font-family:var(--serif);margin:34px 0 0;color:var(--ink)}
+.rooms dt i{font-style:normal;color:var(--line);font-size:14px;margin-left:4px}
 .rooms{border-top:1px solid var(--rule);margin:0 0 30px}
 .rooms dt{font-family:var(--latin);font-size:17px;letter-spacing:.06em;padding:14px 0 0;color:var(--ink)}
 .rooms dd{margin:0;padding:2px 0 12px;border-bottom:1px solid var(--rule);font-size:14px;color:var(--ink2)}
